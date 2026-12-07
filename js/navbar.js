@@ -27,7 +27,6 @@
         '        <div class="navbar-nav ms-auto py-0 pe-4">',
         '            ' + navLink('index.html', 'Home'),
         '            ' + navLink('about.html', 'About'),
-        '            ' + navLink('service.html', 'Services'),
         '            ' + navLink('menu.html', 'Courses'),
         '            <div class="nav-item dropdown">',
         '                <a href="#" class="nav-link dropdown-toggle' + (onPages ? ' active' : '') + '" data-bs-toggle="dropdown">Pages</a>',

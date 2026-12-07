@@ -2,7 +2,7 @@
   "news": [
     {
       "featured": true,
-      "image": "training-1.jpg",
+      "image": "about-img1.jpg",
       "date_en": "November 2026",
       "date_km": "វិច្ឆិកា 2026",
       "badge_en": "Announcement",
@@ -20,7 +20,7 @@
     },
     {
       "featured": false,
-      "image": "training-2.jpg",
+      "image": "about-img2.jpg",
       "date_en": "October 2026",
       "date_km": "តុលា 2026",
       "title_en": "Pearson certification preparation",
@@ -33,7 +33,7 @@
     },
     {
       "featured": false,
-      "image": "training-3.jpg",
+      "image": "about-img3.jpg",
       "date_en": "October 2026",
       "date_km": "តុលា 2026",
       "title_en": "Hands-on creative labs",
@@ -42,11 +42,11 @@
       "excerpt_km": "អនុវត្តលើគម្រោងពិត ក្នុងមន្ទីរកុំព្យូទ័រ និងមេឌៀរបស់យើង ជាមួយគ្រូបង្គោលដែលមានបទពិសោធន៍។",
       "link_label_en": "Read more",
       "link_label_km": "អានបន្ថែម",
-      "link": "service.html"
+      "link": "menu.html"
     },
     {
       "featured": false,
-      "image": "training-4.jpg",
+      "image": "about-img1.jpg",
       "date_en": "September 2026",
       "date_km": "កញ្ញា 2026",
       "title_en": "Career-focused training",

@@ -2,7 +2,12 @@
     var form = document.getElementById('enroll-form');
     if (!form) return;
 
-    var endpoint = 'itechmediabusiness@gmail.com';
+    var mailEndpoint = 'itechmediabusiness@gmail.com';
+
+    // The CRM keeps the application; the mail copy is a backup that costs nothing to lose.
+    // Both values are public by nature — the CRM also checks the honeypot and throttles.
+    var crmUrl = 'https://crm.itechmediakh.com/intake/enrollment';
+    var crmToken = '2da79cfdf38cfaefedfaa2dae911e8a4f3cfeca2169cdbc2';
 
     var copy = {
         en: {
@@ -39,6 +44,33 @@
         }
     }
 
+    function postJson(url, body, headers) {
+        var controller = new AbortController();
+        var timer = setTimeout(function () {
+            controller.abort();
+        }, 20000);
+
+        return fetch(url, {
+            method: 'POST',
+            headers: Object.assign({ 'Content-Type': 'application/json' }, headers || {}),
+            body: JSON.stringify(body),
+            signal: controller.signal
+        })
+            .then(function (response) {
+                clearTimeout(timer);
+                return response.json().catch(function () {
+                    return {};
+                }).then(function (data) {
+                    return { ok: response.ok, status: response.status, data: data };
+                });
+            })
+            .catch(function (error) {
+                clearTimeout(timer);
+                console.warn('[enroll] ' + url + ' failed:', error);
+                return { ok: false, status: 0, data: {} };
+            });
+    }
+
     form.addEventListener('submit', function (event) {
         event.preventDefault();
         if (sending) return;
@@ -56,19 +88,16 @@
         var course = value('course');
         var message = value('message');
         var honey = form.querySelector('input[name="_honey"]');
+        var honeypot = honey ? honey.value : '';
 
         var payload = {
             name: name,
             email: email,
             phone: phone,
-            start_date: startdate,
+            startdate: startdate,
             course: course,
             message: message,
-            _subject: '[Enrollment] ' + (course || labels.subject),
-            _replyto: email,
-            _template: 'table',
-            _captcha: 'false',
-            _honey: honey ? honey.value : ''
+            _honey: honeypot
         };
 
         sending = true;
@@ -77,45 +106,44 @@
         button.textContent = labels.sending;
         showStatus('sending', labels.sending);
 
-        var controller = new AbortController();
-        var timer = setTimeout(function () {
-            controller.abort();
-        }, 20000);
+        var crmRequest = postJson(crmUrl, payload, { 'X-Intake-Token': crmToken })
+            .then(function (result) {
+                if (result.ok) {
+                    return true;
+                }
+                // A 401/503 here means the CRM key is out of sync, not that the visitor
+                // did anything wrong, so only the mail result decides what they are told.
+                console.warn('[enroll] CRM rejected the application with HTTP ' + result.status, result);
+                return false;
+            });
 
-        fetch('https://formsubmit.co/ajax/' + endpoint, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-                'Accept': 'application/json'
-            },
-            body: JSON.stringify(payload),
-            signal: controller.signal
-        })
-            .then(function (response) {
-                return response.json().catch(function () {
-                    return {};
-                });
-            })
-            .then(function (data) {
-                var sent = data && (data.success === true || data.success === 'true');
-                var needsActivation = data && /activat/i.test(data.message || '');
-                if (sent) {
+        var mailRequest = postJson('https://formsubmit.co/ajax/' + mailEndpoint, Object.assign({}, payload, {
+            _subject: '[Enrollment] ' + (course || labels.subject),
+            _replyto: email,
+            _template: 'table',
+            _captcha: 'false'
+        }), { 'Accept': 'application/json' })
+            .then(function (result) {
+                var sent = result.ok && (result.data.success === true || result.data.success === 'true');
+                if (!sent && /activat/i.test(result.data.message || '')) {
+                    console.warn('[enroll] FormSubmit endpoint is not activated yet. Open the recipient inbox and click the "Activate Form" link from FormSubmit, then submit again.', mailEndpoint);
+                } else if (!sent) {
+                    console.warn('[enroll] FormSubmit rejected the submission:', result.data);
+                }
+                return sent;
+            });
+
+        Promise.all([crmRequest, mailRequest])
+            .then(function (results) {
+                var stored = results[0] || results[1];
+                if (stored) {
                     showStatus('success', labels.success);
                     form.reset();
                 } else {
-                    if (needsActivation) {
-                        console.warn('[enroll] FormSubmit endpoint is not activated yet. Open the recipient inbox and click the "Activate Form" link from FormSubmit, then submit again.', endpoint);
-                    } else {
-                        console.warn('[enroll] FormSubmit rejected the submission:', data);
-                    }
-                    showStatus('error', labels.error, endpoint);
+                    showStatus('error', labels.error, mailEndpoint);
                 }
             })
-            .catch(function () {
-                showStatus('error', labels.error, endpoint);
-            })
             .then(function () {
-                clearTimeout(timer);
                 sending = false;
                 button.disabled = false;
                 button.textContent = idleLabel;

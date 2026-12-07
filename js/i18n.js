@@ -5,7 +5,6 @@
         'Loading...': 'កំពុងផ្ទុក...',
         'Home': 'ទំព័រដើម',
         'About': 'អំពីយើង',
-        'Services': 'សេវាកម្ម',
         'Courses': 'វគ្គសិក្សា',
         'Pages': 'ទំព័រ',
         'Enroll': 'ចុះឈ្មោះ',
@@ -14,7 +13,6 @@
         'Contact': 'ទំនាក់ទំនង',
         'Enroll Now': 'ចុះឈ្មោះឥឡូវ',
         'About Us': 'អំពីយើង',
-        'Our Services': 'សេវាកម្មរបស់យើង',
         'Enroll Online': 'ចុះឈ្មោះតាមអនឡាញ',
         'Contact Us': 'ទំនាក់ទំនងមកកាន់ពួកយើង',
         'Our Partners': 'ដៃគូរបស់យើង',
@@ -26,8 +24,6 @@
         '8:30 AM - 11:30 AM': '8:30 ព្រឹក - 11:30 ព្រឹក',
         ', ALL RIGHTS RESERVED.': ', រក្សាសិទ្ធិគ្រប់យ៉ាង។',
         'English': 'អង់គ្លេស',
-
-        'Learn Today, Lead Tomorrow': 'រៀនថ្ងៃនេះ ដឹកនាំថ្ងៃស្អែក',
         'Stop dreaming,': 'ឈប់គ្រាន់តែស្រមៃ,',
         'start doing.': 'ចាប់ផ្តើមអនុវត្ត។',
         'Welcome to': 'សូមស្វាគមន៍មកកាន់',
@@ -384,12 +380,6 @@
             titleKm: 'អំពីយើង | I-Tech Media Center',
             description: 'Learn about I-Tech Media, a digital and IT training center in Phnom Penh empowering Cambodian professionals with practical, affordable education.',
             descriptionKm: 'ស្វែងយល់អំពី I-Tech Media មជ្ឈមណ្ឌលបណ្តុះបណ្តាលឌីជីថល និង IT នៅភ្នំពេញ ដែលផ្តល់ការអប់រំជាក់ស្តែង និងតម្លៃសមរម្យដល់អ្នកជំនាញកម្ពុជា។'
-        },
-        'service.html': {
-            title: 'Services | I-Tech Media Center',
-            titleKm: 'សេវាកម្ម | I-Tech Media Center',
-            description: 'Explore I-Tech Media services: expert-led training, Pearson certification, creative media labs, flexible schedules and career support.',
-            descriptionKm: 'ស្វែងយល់សេវាកម្មរបស់ I-Tech Media៖ ការបណ្តុះបណ្តាលដោយអ្នកជំនាញ វិញ្ញាបនបត្រ Pearson មន្ទីរមេឌៀច្នៃប្រឌិត កាលវិភាគបត់បែន និងការគាំទ្រអាជីព។'
         },
         'menu.html': {
             title: 'Courses | I-Tech Media Center',

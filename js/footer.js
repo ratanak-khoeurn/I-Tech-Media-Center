@@ -19,7 +19,6 @@
       '            <div class="col-lg-3 col-md-6">',
       '                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">All Pages</h4>',
       '                <a class="btn btn-link" href="about.html">About Us</a>',
-      '                <a class="btn btn-link" href="service.html">Our Services</a>',
       '                <a class="btn btn-link" href="menu.html">Courses</a>',
       '                <a class="btn btn-link" href="booking.html">Enroll Online</a>',
       '                <a class="btn btn-link" href="news.html">News &amp; Updates</a>',

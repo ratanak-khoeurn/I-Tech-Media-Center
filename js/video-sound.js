@@ -12,6 +12,27 @@
         return;
     }
 
+    if (video) {
+        var start = function () {
+            video.preload = 'metadata';
+            var started = video.play();
+            if (started && typeof started.catch === 'function') started.catch(function () {});
+        };
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (entries) {
+                for (var i = 0; i < entries.length; i++) {
+                    if (!entries[i].isIntersecting) continue;
+                    io.disconnect();
+                    start();
+                    break;
+                }
+            }, { rootMargin: '200px 0px' });
+            io.observe(video);
+        } else {
+            start();
+        }
+    }
+
     if (!video || !button) return;
 
     function sync() {
