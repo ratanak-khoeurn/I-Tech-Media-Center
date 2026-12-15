@@ -129,6 +129,86 @@
       "caption_km": "វគ្គសិក្សាក្នុងមន្ទីរ"
     },
     {
+      "image": "gallery/class-10.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 10",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 10",
+      "caption_en": "Class Activities 10",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 10"
+    },
+    {
+      "image": "gallery/class-11.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 11",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 11",
+      "caption_en": "Class Activities 11",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 11"
+    },
+    {
+      "image": "gallery/class-12.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 12",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 12",
+      "caption_en": "Class Activities 12",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 12"
+    },
+    {
+      "image": "gallery/class-13.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 13",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 13",
+      "caption_en": "Class Activities 13",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 13"
+    },
+    {
+      "image": "gallery/class-14.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 14",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 14",
+      "caption_en": "Class Activities 14",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 14"
+    },
+    {
+      "image": "gallery/class-15.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 15",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 15",
+      "caption_en": "Class Activities 15",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 15"
+    },
+    {
+      "image": "gallery/class-16.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 16",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 16",
+      "caption_en": "Class Activities 16",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 16"
+    },
+    {
+      "image": "gallery/class-17.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 17",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 17",
+      "caption_en": "Class Activities 17",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 17"
+    },
+    {
+      "image": "gallery/class-18.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 18",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 18",
+      "caption_en": "Class Activities 18",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 18"
+    },
+    {
+      "image": "gallery/class-19.jpg",
+      "category": "class",
+      "alt_en": "Class Activities 19",
+      "alt_km": "សកម្មភាពថ្នាក់រៀន 19",
+      "caption_en": "Class Activities 19",
+      "caption_km": "សកម្មភាពថ្នាក់រៀន 19"
+    },
+    {
       "image": "gallery/campus-1.jpg",
       "category": "campus",
       "alt_en": "I-Tech Media campus entrance",
@@ -151,6 +231,14 @@
       "alt_km": "មន្ទីរកុំព្យូទ័រចម្បង",
       "caption_en": "Main computer lab",
       "caption_km": "មន្ទីរកុំព្យូទ័រចម្បង"
+    },
+    {
+      "image": "gallery/campus-4.png",
+      "category": "campus",
+      "alt_en": "Our Campus 4",
+      "alt_km": "បរិវេណសាលារបស់យើង 4",
+      "caption_en": "Our Campus 4",
+      "caption_km": "បរិវេណសាលារបស់យើង 4"
     }
   ]
 }

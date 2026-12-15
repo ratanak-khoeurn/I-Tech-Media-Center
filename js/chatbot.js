@@ -74,8 +74,8 @@
                 links: [['View course details', 'menu.html']]
             },
             instructors: {
-                text: 'Our instructors are experienced professionals in design, photography, cinematography, computer office and IT. Meet them on the Instructors page.',
-                links: [['Meet our instructors', 'team.html']]
+                text: 'Our instructors are experienced professionals in design, photography, cinematography, computer office and IT. Contact us if you would like to learn more about our teaching team.',
+                links: [['Contact us', 'contact.html']]
             },
             testimonials: {
                 text: 'Our students study graphic design, photography, cinematography, computer office and IT. Read their feedback on the Testimonials page.',
@@ -153,8 +153,8 @@
                 links: [['មើលវគ្គសិក្សា', 'menu.html']]
             },
             instructors: {
-                text: 'គ្រូបង្គោលរបស់យើងជាអ្នកជំនាញដែលមានបទពិសោធន៍ក្នុងរចនា ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ ជួបពួកគាត់នៅទំព័រគ្រូបង្គោល។',
-                links: [['គ្រូបង្គោលរបស់យើង', 'team.html']]
+                text: 'គ្រូបង្គោលរបស់យើងជាអ្នកជំនាញដែលមានបទពិសោធន៍ក្នុងរចនា ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ សូមទាក់ទងយើង ប្រសិនបើអ្នកចង់ស្វែងយល់បន្ថែមអំពីក្រុមគ្រូបង្គោលរបស់យើង។',
+                links: [['ទាក់ទងយើង', 'contact.html']]
             },
             testimonials: {
                 text: 'សិស្សរបស់យើងរៀនរចនាក្រាហ្វិក ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ អានមតិរបស់ពួកគេនៅទំព័រមតិអ្នករៀន។',

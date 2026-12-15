@@ -32,7 +32,7 @@
         '                <a href="#" class="nav-link dropdown-toggle' + (onPages ? ' active' : '') + '" data-bs-toggle="dropdown">Pages</a>',
         '                <div class="dropdown-menu m-0">',
         '                    <a href="booking.html" class="dropdown-item">Enroll</a>',
-        '                    <a href="team.html" class="dropdown-item">Instructors</a>',
+        '                    <a href="team.html" class="dropdown-item" hidden>Instructors</a>',
         '                    <a href="testimonial.html" class="dropdown-item">Testimonials</a>',
         '                    <a href="news.html" class="dropdown-item">News &amp; Updates</a>',
         '                    <a href="event.html" class="dropdown-item">Events</a>',

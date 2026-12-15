@@ -15,7 +15,14 @@
             certifications: 'Certifications',
             selectCourse: 'Select a course',
             otherCourse: 'Other / Not sure',
-            viewProfile: 'View profile'
+            viewProfile: 'View profile',
+            galleryAll: 'All',
+            galleryCategories: {
+                graduation: 'Graduation',
+                class: 'Class Activities',
+                campus: 'Our Campus',
+                other: 'Other'
+            }
         },
         km: {
             duration: 'រយៈពេល',
@@ -25,7 +32,14 @@
             certifications: 'វិញ្ញាបនបត្រ',
             selectCourse: 'ជ្រើសរើសវគ្គសិក្សា',
             otherCourse: 'ផ្សេងៗ / មិនប្រាកដ',
-            viewProfile: 'មើលប្រវត្តិរូប'
+            viewProfile: 'មើលប្រវត្តិរូប',
+            galleryAll: 'ទាំងអស់',
+            galleryCategories: {
+                graduation: 'បញ្ចប់ការសិក្សា',
+                class: 'សកម្មភាពថ្នាក់រៀន',
+                campus: 'បរិវេណសាលារបស់យើង',
+                other: 'ផ្សេងៗ'
+            }
         }
     };
 
@@ -312,21 +326,205 @@
     }
 
     /* ------------------------------------------------------------- gallery */
-    function galleryItem(photo) {
+    var GALLERY_ORDER = ['graduation', 'class', 'campus'];
+    var GALLERY_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif'];
+    var GALLERY_MAX_NEW = 100;
+
+    function galleryPhoto(raw) {
+        return typeof raw === 'string' ? { image: raw } : (raw || {});
+    }
+
+    function galleryBase(photo) {
+        return String(galleryPhoto(photo).image || '').split('/').pop().replace(/\.[^.]+$/, '');
+    }
+
+    function galleryImageKey(photo) {
+        var value = String(galleryPhoto(photo).image || '').replace(/^\/+/, '');
+        if (value.indexOf('img/') === 0) value = value.slice(4);
+        return value;
+    }
+
+    function galleryCategory(photo) {
+        if (photo.category) return slug(photo.category) || 'other';
+        var base = galleryBase(photo);
+        return slug(base.split(/[-_\s]+/)[0]) || 'other';
+    }
+
+    function galleryLabel(category) {
+        var labels = LABELS[lang].galleryCategories || {};
+        if (labels[category]) return labels[category];
+        return String(category || 'Other')
+            .replace(/[-_]+/g, ' ')
+            .replace(/\b[a-z]/g, function (ch) { return ch.toUpperCase(); });
+    }
+
+    function galleryDefaultCaption(photo, category) {
+        var base = galleryBase(photo);
+        var number = base.match(/-(\d+)$/);
+        if (number) return galleryLabel(category) + ' ' + number[1];
+        return base.replace(/[-_]+/g, ' ').replace(/^\w/, function (ch) { return ch.toUpperCase(); });
+    }
+
+    function galleryItem(raw) {
+        var photo = galleryPhoto(raw);
+        if (!photo.image) return '';
+        var category = galleryCategory(photo);
+        var caption = text(photo, 'caption') || galleryDefaultCaption(photo, category);
+        var alt = text(photo, 'alt') || caption;
         return [
-            '<figure class="gallery-item" data-filter-item data-category="' + esc(photo.category) + '">',
+            '<figure class="gallery-item" data-filter-item data-category="' + esc(category) + '">',
             '  <div class="gallery-media">',
-            '    <img src="' + esc(media(photo.image)) + '" alt="' + esc(text(photo, 'alt')) + '" loading="lazy">',
+            '    <img src="' + esc(media(photo.image)) + '" alt="' + esc(alt) + '" loading="lazy" decoding="async">',
             '  </div>',
-            '  <figcaption>' + esc(text(photo, 'caption')) + '</figcaption>',
+            '  <figcaption>' + esc(caption) + '</figcaption>',
             '</figure>'
         ].join('\n');
+    }
+
+    function sortGallery(photos) {
+        return photos.slice().sort(function (a, b) {
+            var pa = galleryPhoto(a);
+            var pb = galleryPhoto(b);
+            var ca = galleryCategory(pa);
+            var cb = galleryCategory(pb);
+            var ai = GALLERY_ORDER.indexOf(ca);
+            var bi = GALLERY_ORDER.indexOf(cb);
+            var ar = ai === -1 ? GALLERY_ORDER.length : ai;
+            var br = bi === -1 ? GALLERY_ORDER.length : bi;
+            if (ar !== br) return ar - br;
+            if (ca !== cb) return ca.localeCompare(cb);
+            return galleryBase(pa).localeCompare(galleryBase(pb), undefined, { numeric: true, sensitivity: 'base' });
+        });
+    }
+
+    function galleryExtensions(photos, category) {
+        var list = [];
+        photos.forEach(function (raw) {
+            var photo = galleryPhoto(raw);
+            if (!photo.image || galleryCategory(photo) !== category) return;
+            var match = String(photo.image).match(/\.([a-z0-9]+)(?:[?#].*)?$/i);
+            if (!match) return;
+            var ext = match[1].toLowerCase();
+            if (list.indexOf(ext) === -1) list.push(ext);
+        });
+        GALLERY_EXTENSIONS.forEach(function (ext) {
+            if (list.indexOf(ext) === -1) list.push(ext);
+        });
+        return list;
+    }
+
+    function probeGalleryImage(url) {
+        if (typeof fetch !== 'function') return Promise.resolve(false);
+        return fetch(url, { method: 'HEAD', cache: 'no-store' }).then(function (res) {
+            if (!res.ok) return false;
+            var type = (res.headers && res.headers.get('content-type')) || '';
+            return !type || type.indexOf('image/') === 0;
+        }).catch(function () { return false; });
+    }
+
+    function probeGalleryIndex(category, index, extensions) {
+        var position = 0;
+        function next() {
+            if (position >= extensions.length) return Promise.resolve('');
+            var ext = extensions[position++];
+            var url = 'img/gallery/' + encodeURIComponent(category) + '-' + index + '.' + ext;
+            return probeGalleryImage(url).then(function (ok) {
+                return ok ? 'gallery/' + category + '-' + index + '.' + ext : next();
+            });
+        }
+        return next();
+    }
+
+    function discoverGalleryCategory(category, startIndex, extensions, limit) {
+        var found = [];
+        function next(index) {
+            if (index >= limit) return Promise.resolve(found);
+            return probeGalleryIndex(category, index, extensions).then(function (image) {
+                if (!image) return found;
+                found.push({ image: image, category: category });
+                return next(index + 1);
+            });
+        }
+        return next(startIndex);
+    }
+
+    function discoverGallery(photos) {
+        var categories = GALLERY_ORDER.slice();
+        photos.forEach(function (raw) {
+            var photo = galleryPhoto(raw);
+            if (!photo.image) return;
+            var category = galleryCategory(photo);
+            if (categories.indexOf(category) === -1) categories.push(category);
+        });
+
+        var jobs = categories.map(function (category) {
+            var max = 0;
+            photos.forEach(function (raw) {
+                var photo = galleryPhoto(raw);
+                if (!photo.image || galleryCategory(photo) !== category) return;
+                var base = galleryBase(photo);
+                var match = base.match(/-(\d+)$/);
+                if (!match) return;
+                if (slug(base.split(/[-_\s]+/)[0]) !== category) return;
+                max = Math.max(max, parseInt(match[1], 10));
+            });
+            return discoverGalleryCategory(category, max + 1, galleryExtensions(photos, category), max + 1 + GALLERY_MAX_NEW);
+        });
+
+        return Promise.all(jobs).then(function (groups) {
+            var merged = photos.slice();
+            var seen = {};
+            merged.forEach(function (raw) {
+                var key = galleryImageKey(raw).toLowerCase();
+                if (key) seen[key] = true;
+            });
+            groups.forEach(function (group) {
+                group.forEach(function (photo) {
+                    var key = photo.image.toLowerCase();
+                    if (seen[key]) return;
+                    seen[key] = true;
+                    merged.push(photo);
+                });
+            });
+            return sortGallery(merged);
+        });
+    }
+
+    function renderGalleryTabs(photos) {
+        var tabs = document.querySelector('[data-cms="gallery-tabs"]');
+        if (!tabs) return;
+        var categories = [];
+        photos.forEach(function (raw) {
+            var photo = galleryPhoto(raw);
+            if (!photo.image) return;
+            var category = galleryCategory(photo);
+            if (categories.indexOf(category) === -1) categories.push(category);
+        });
+        categories.sort(function (a, b) {
+            var ai = GALLERY_ORDER.indexOf(a);
+            var bi = GALLERY_ORDER.indexOf(b);
+            if (ai === -1 && bi === -1) return a.localeCompare(b);
+            if (ai === -1) return 1;
+            if (bi === -1) return -1;
+            return ai - bi;
+        });
+        var list = ['all'].concat(categories);
+        tabs.innerHTML = list.map(function (category, i) {
+            var label = category === 'all' ? LABELS[lang].galleryAll : galleryLabel(category);
+            return '<button type="button" class="gallery-tab" role="tab" aria-selected="' + (i === 0 ? 'true' : 'false') +
+                '" data-filter-category="' + esc(category) + '">' + esc(label) + '</button>';
+        }).join('');
     }
 
     function renderGallery(list) {
         var grid = mount('gallery');
         if (!grid) return;
-        grid.innerHTML = list.map(galleryItem).join('');
+        var photos = (list || []).filter(function (raw) {
+            var photo = galleryPhoto(raw);
+            return !!photo.image;
+        });
+        renderGalleryTabs(photos);
+        grid.innerHTML = photos.map(galleryItem).join('');
     }
 
     /* ---------------------------------------------------------- instructors */
@@ -482,6 +680,11 @@
             if (data) cache[name] = data;
         });
     })).then(function () {
+        if (!cache.gallery) return null;
+        return discoverGallery(cache.gallery.photos || []).then(function (photos) {
+            cache.gallery.photos = photos;
+        });
+    }).then(function () {
         lang = document.documentElement.lang === 'km' ? 'km' : 'en';
         renderAll();
     });
