@@ -41,7 +41,7 @@
         '                    <p class="about-lead mb-4">I-Tech Media is a media and digital skills training center in Phnom Penh specializing in IT education and professional certification programs.</p>',
         '                    <p class="mb-4">We help students, professionals and career changers build practical skills in computer office, graphic design, video editing, 3D, animation and IT — taught hands-on, in a supportive environment and at a price that works.</p>',
         '                </div>',
-        '                <a class="btn btn-primary about-cta" href="contact.html">Contact Us<i class="fa fa-arrow-right" aria-hidden="true"></i></a>',
+        '                <a class="btn btn-primary about-cta" href="contact">Contact Us<i class="fa fa-arrow-right" aria-hidden="true"></i></a>',
         '            </div>',
         '        </div>',
         '    </div>',

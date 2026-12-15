@@ -13,10 +13,10 @@
       "points_km": "វិញ្ញាបនបត្រ IT ដែលទទួលស្គាល់ជាអន្តរជាតិ\nការរៀបចំសម្រាប់ការប្រឡង រួមបញ្ចូលក្នុងវគ្គសិក្សាវិញ្ញាបនបត្រនីមួយៗ\nវិញ្ញាបនបត្រដែលអាចប្រើបាន ទោះរៀន ធ្វើការ ឬធ្វើចំណាកស្រុកទៅក្រៅប្រទេស",
       "cta_en": "Explore certifications",
       "cta_km": "មើលវិញ្ញាបនបត្រ",
-      "cta_url": "menu.html",
+      "cta_url": "menu",
       "secondary_en": "Contact us",
       "secondary_km": "ទាក់ទងយើង",
-      "secondary_url": "contact.html"
+      "secondary_url": "contact"
     }
   ]
 }

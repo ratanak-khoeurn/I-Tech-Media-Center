@@ -75,11 +75,11 @@
 
             var cta = el.querySelector('.promo-cta');
             cta.textContent = pick(slide, 'cta');
-            cta.href = slide.cta_url || 'booking.html';
+            cta.href = slide.cta_url || 'booking';
 
             var secondary = el.querySelector('.promo-link');
             secondary.textContent = pick(slide, 'secondary');
-            secondary.href = slide.secondary_url || 'menu.html';
+            secondary.href = slide.secondary_url || 'menu';
             secondary.hidden = !secondary.textContent;
 
             el.querySelector('.promo-media img').alt = pick(slide, 'image_alt');

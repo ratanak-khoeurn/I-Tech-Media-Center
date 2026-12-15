@@ -113,3 +113,53 @@
     
 })(jQuery);
 
+/* Local preview fallback: static servers without Vercel's cleanUrls return 404
+ * for extensionless page links, so rewrite those links back to .html there. */
+(function () {
+    "use strict";
+    if (typeof fetch !== 'function') return;
+    var cleanSupported = false;
+    var PAGE_LINK = /^(?![a-z][a-z0-9+.-]*:|\/|#)([A-Za-z0-9_-]+)([?#].*)?$/i;
+
+    function rewriteLink(anchor) {
+        if (!anchor || anchor.hasAttribute('data-clean-link')) return;
+        var href = anchor.getAttribute('href');
+        if (!href) return;
+        var match = href.match(PAGE_LINK);
+        if (!match) return;
+        anchor.setAttribute('href', match[1] + '.html' + (match[2] || ''));
+        anchor.setAttribute('data-clean-link', '');
+    }
+
+    function rewriteLinks(root) {
+        if (cleanSupported || !root) return;
+        if (root.matches && root.matches('a[href]')) rewriteLink(root);
+        var links = root.querySelectorAll ? root.querySelectorAll('a[href]:not([data-clean-link])') : [];
+        for (var i = 0; i < links.length; i++) rewriteLink(links[i]);
+    }
+
+    function armFallback() {
+        rewriteLinks(document);
+        if (typeof MutationObserver === 'undefined' || !document.body) return;
+        new MutationObserver(function (mutations) {
+            mutations.forEach(function (mutation) {
+                if (mutation.type === 'attributes') {
+                    rewriteLink(mutation.target);
+                    return;
+                }
+                Array.prototype.forEach.call(mutation.addedNodes, function (node) {
+                    if (node.nodeType === 1) rewriteLinks(node);
+                });
+            });
+        }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['href'] });
+    }
+
+    fetch(new URL('about', window.location.href).href, { method: 'HEAD', cache: 'no-store' }).then(function (res) {
+        if (res.ok) {
+            cleanSupported = true;
+            return;
+        }
+        armFallback();
+    }).catch(armFallback);
+})();
+

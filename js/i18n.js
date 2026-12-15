@@ -446,8 +446,8 @@
     var originalDescription = metaEl ? metaEl.getAttribute('content') : '';
 
     function currentFile() {
-        var file = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
-        return /\.html?$/.test(file) ? file : 'index.html';
+        var file = (window.location.pathname.split('/').pop() || 'index').toLowerCase().replace(/\.html?$/, '') || 'index';
+        return file + '.html';
     }
 
     function eachTextNode(fn) {

@@ -11,8 +11,8 @@
             close: 'Close chat',
             welcome: "Hi! I'm the I-Tech Media assistant. Ask me about any course — fees, duration or curriculum — and I'll answer for that course.",
             chips: ['Courses', 'Course fees', 'Enroll', 'Why choose us', 'Contact'],
-            courseLinks: [['View course details', 'menu.html'], ['Enroll online', 'booking.html']],
-            feeLinks: [['Contact us for fees', 'contact.html'], ['Enroll online', 'booking.html']]
+            courseLinks: [['View course details', 'menu'], ['Enroll online', 'booking']],
+            feeLinks: [['Contact us for fees', 'contact'], ['Enroll online', 'booking']]
         },
         km: {
             title: 'ជំនួយការ I-Tech Media',
@@ -23,8 +23,8 @@
             close: 'បិទការសន្ទនា',
             welcome: 'សួស្តី! ខ្ញុំជាជំនួយការរបស់ I-Tech Media។ សួរអំពីវគ្គសិក្សាណាមួយ — តម្លៃ រយៈពេល ឬកម្មវិធីសិក្សា — ហើយខ្ញុំនឹងឆ្លើយសម្រាប់វគ្គនោះ។',
             chips: ['វគ្គសិក្សា', 'តម្លៃវគ្គសិក្សា', 'ចុះឈ្មោះ', 'ហេតុអ្វីជ្រើសរើសយើង', 'ទំនាក់ទំនង'],
-            courseLinks: [['មើលវគ្គសិក្សា', 'menu.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']],
-            feeLinks: [['ទាក់ទងសម្រាប់តម្លៃ', 'contact.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
+            courseLinks: [['មើលវគ្គសិក្សា', 'menu'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking']],
+            feeLinks: [['ទាក់ទងសម្រាប់តម្លៃ', 'contact'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking']]
         }
     };
 
@@ -35,67 +35,67 @@
             },
             courses: {
                 text: "Here's what you can study at I-Tech Media:\n• Local: Computer Office, Robotics, Graphic Design, Photography (Beginner & Professional), Cinematography\n• International (Pearson): Generative AI, CyberSecurity, Software Development\n\nName any course and I'll tell you its duration, class size and curriculum.",
-                links: [['Full course list', 'menu.html'], ['Enroll online', 'booking.html']]
+                links: [['Full course list', 'menu'], ['Enroll online', 'booking']]
             },
             enrollment: {
                 text: "Enrolling starts with the online admission form:\n1. Open the Enroll Online page\n2. Complete the admission form (personal, contact and education details)\n3. Submit — our team will contact you\n\nYou can also call us if you need help choosing a course.",
-                links: [['Enroll online', 'booking.html'], ['Contact us', 'contact.html']]
+                links: [['Enroll online', 'booking'], ['Contact us', 'contact']]
             },
             fees: {
                 text: "Tuition varies by program and intake. Please contact our team for the current fee and payment options for the course you're interested in — we're happy to help.",
-                links: [['Contact us', 'contact.html'], ['Enroll online', 'booking.html']]
+                links: [['Contact us', 'contact'], ['Enroll online', 'booking']]
             },
             schedule: {
                 text: "Office hours:\n• Monday–Friday: 8:00 AM – 7:30 PM\n• Saturday–Sunday: 8:30 AM – 11:30 AM\n\nClasses are available in morning, evening and weekend sessions. Contact us for the timetable of your course.",
-                links: [['Contact us', 'contact.html']]
+                links: [['Contact us', 'contact']]
             },
             location: {
                 text: "We're at Building #108, St. 472, Sangkat Toul Tom Poung I, Khan Chamkarmorn, Phnom Penh.\n\nThe contact page includes the map and directions.",
-                links: [['Contact & map', 'contact.html']]
+                links: [['Contact & map', 'contact']]
             },
             contact: {
                 text: "You can reach us at:\n• Phone: (+855) 096 582 8662 / 092 426 205\n• Email: info@itechmediakh.com\n• Facebook: I-Tech Media School\n\nOur team usually replies during office hours.",
-                links: [['Contact page', 'contact.html'], ['Email us', 'mailto:info@itechmediakh.com'], ['Facebook', 'https://www.facebook.com/itechmediaschool']]
+                links: [['Contact page', 'contact'], ['Email us', 'mailto:info@itechmediakh.com'], ['Facebook', 'https://www.facebook.com/itechmediaschool']]
             },
             certification: {
                 text: "I-Tech Media is a Pearson Silver Partner. Our international certification tracks are:\n• Generative AI (CCS-100)\n• IT Specialist CyberSecurity (INF-105)\n• IT Specialist Software Development (PC305)\n\nEach program is 60 hours and includes exam preparation.",
-                links: [['Certification courses', 'menu.html']]
+                links: [['Certification courses', 'menu']]
             },
             why: {
                 text: "Here's why students choose I-Tech Media:\n• Industry-relevant training built around real market needs\n• Experienced and supportive instructors\n• Hands-on learning with real projects\n• Modern computer lab and up-to-date equipment\n• Affordable fees and flexible schedules\n• A pathway to careers in IT, media, design and creative industries",
-                links: [['Why choose us', 'about.html'], ['View courses', 'menu.html']]
+                links: [['Why choose us', 'about'], ['View courses', 'menu']]
             },
             about: {
                 text: "I-Tech Media is a media and digital skills training center in Phnom Penh. We offer hands-on local courses in computer office, robotics, graphic design, photography and cinematography, plus Pearson professional certifications in AI, cybersecurity and software development.",
-                links: [['About us', 'about.html'], ['View courses', 'menu.html']]
+                links: [['About us', 'about'], ['View courses', 'menu']]
             },
             details: {
                 text: "Course length ranges from 10 to 60 hours, and classes have 10–15 students. Tell me a course name — for example Robotics or Graphic Design — and I'll give you its duration, class size and curriculum.",
-                links: [['View course details', 'menu.html']]
+                links: [['View course details', 'menu']]
             },
             instructors: {
                 text: 'Our instructors are experienced professionals in design, photography, cinematography, computer office and IT. Contact us if you would like to learn more about our teaching team.',
-                links: [['Contact us', 'contact.html']]
+                links: [['Contact us', 'contact']]
             },
             testimonials: {
                 text: 'Our students study graphic design, photography, cinematography, computer office and IT. Read their feedback on the Testimonials page.',
-                links: [['Student testimonials', 'testimonial.html']]
+                links: [['Student testimonials', 'testimonial']]
             },
             news: {
                 text: 'Course announcements, campus updates and student success stories are on our News & Updates page. The latest post is about new term enrollment.',
-                links: [['News & Updates', 'news.html'], ['Enroll online', 'booking.html']]
+                links: [['News & Updates', 'news'], ['Enroll online', 'booking']]
             },
             events: {
                 text: 'Upcoming events include Open Day & Free Trial Class, Pearson IT Certification Info Session, Creative Portfolio Workshop and a Weekend Career Talk. See the Events page for dates and times.',
-                links: [['Upcoming events', 'event.html'], ['Register', 'booking.html']]
+                links: [['Upcoming events', 'event'], ['Register', 'booking']]
             },
             gallery: {
                 text: 'You can see photos from our certificate presentations, class activities and campus on the Gallery page. Use the tabs to browse by category.',
-                links: [['Photo gallery', 'gallery.html']]
+                links: [['Photo gallery', 'gallery']]
             },
             human: {
                 text: "Sure — our team can help you directly:\n• Phone: (+855) 096 582 8662 / 092 426 205\n• Email: info@itechmediakh.com\n\nYou can also send a message from the contact page.",
-                links: [['Contact us', 'contact.html'], ['Email us', 'mailto:info@itechmediakh.com']]
+                links: [['Contact us', 'contact'], ['Email us', 'mailto:info@itechmediakh.com']]
             },
             thanks: {
                 text: "You're welcome! Anything else I can help you with?"
@@ -105,7 +105,7 @@
             },
             fallback: {
                 text: "I'm not sure about that yet. I can help with courses, fees, enrollment, schedules, location, why choose us and contact details. For anything else, please reach our team:",
-                links: [['Contact us', 'contact.html'], ['Email us', 'mailto:info@itechmediakh.com']]
+                links: [['Contact us', 'contact'], ['Email us', 'mailto:info@itechmediakh.com']]
             }
         },
         km: {
@@ -114,67 +114,67 @@
             },
             courses: {
                 text: 'អ្វីដែលអ្នកអាចរៀននៅ I-Tech Media៖\n• ក្នុងស្រុក៖ កុំព្យូទ័រការិយាល័យ រ៉ូបូត រចនាក្រាហ្វិក ការថតរូប (ថ្នាក់ដំបូង និងអាជីព) និងការថតភាពយន្ត\n• អន្តរជាតិ (Pearson)៖ បញ្ញាសិប្បនិម្មិតបង្កើត សន្តិសុខសាយប័រ និងការអភិវឌ្ឍន៍កម្មវិធី\n\nសរសេរឈ្មោះវគ្គសិក្សាណាមួយ ហើយខ្ញុំនឹងប្រាប់អំពីរយៈពេល ចំនួនសិស្ស និងកម្មវិធីសិក្សា។',
-                links: [['វគ្គសិក្សាទាំងអស់', 'menu.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
+                links: [['វគ្គសិក្សាទាំងអស់', 'menu'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking']]
             },
             enrollment: {
                 text: 'ការចុះឈ្មោះចាប់ផ្តើមពីទម្រង់ចុះឈ្មោះតាមអនឡាញ៖\n1. បើកទំព័រចុះឈ្មោះតាមអនឡាញ\n2. បំពេញទម្រង់ចុះឈ្មោះ (ព័ត៌មានផ្ទាល់ខ្លួន ទំនាក់ទំនង និងការសិក្សា)\n3. ដាក់ស្នើ — ក្រុមការងារយើងនឹងទាក់ទងអ្នក\n\nអ្នកក៏អាចទូរស័ព្ទមកកាន់ពួកយើង ប្រសិនបើត្រូវការការណែនាំជ្រើសរើសវគ្គសិក្សា។',
-                links: [['ចុះឈ្មោះតាមអនឡាញ', 'booking.html'], ['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html']]
+                links: [['ចុះឈ្មោះតាមអនឡាញ', 'booking'], ['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact']]
             },
             fees: {
                 text: 'តម្លៃសិក្សាអាចប្រែប្រួលតាមកម្មវិធី និងវគ្គសិក្សា។ សូមទាក់ទងក្រុមការងារយើង ដើម្បីស្វែងយល់អំពីតម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់សម្រាប់វគ្គដែលអ្នកចាប់អារម្មណ៍ — យើងរីករាយក្នុងការជួយ។',
-                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking']]
             },
             schedule: {
                 text: 'ម៉ោងធ្វើការ៖\n• ចន្ទ - សុក្រ៖ 8:00 ព្រឹក – 7:30 ល្ងាច\n• សៅរ៍ - អាទិត្យ៖ 8:30 ព្រឹក – 11:30 ព្រឹក\n\nថ្នាក់រៀនមានវេនព្រឹក ល្ងាច និងចុងសប្តាហ៍។ សូមទាក់ទងយើងសម្រាប់កាលវិភាគវគ្គសិក្សារបស់អ្នក។',
-                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html']]
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact']]
             },
             location: {
                 text: 'អាសយដ្ឋាន៖ Building #108, St. 472, Sangkat Toul Tom Poung I, Khan Chamkarmorn, Phnom Penh។\n\nទំព័រទំនាក់ទំនងមានផែនទី និងការណែនាំផ្លូវ។',
-                links: [['ផែនទី និងទំនាក់ទំនង', 'contact.html']]
+                links: [['ផែនទី និងទំនាក់ទំនង', 'contact']]
             },
             contact: {
                 text: 'អ្នកអាចទាក់ទងយើងតាម៖\n• ទូរស័ព្ទ៖ (+855) 096 582 8662 / 092 426 205\n• អ៊ីមែល៖ info@itechmediakh.com\n• ហ្វេសប៊ុក៖ I-Tech Media School\n\nក្រុមការងារយើងឆ្លើយតបក្នុងម៉ោងធ្វើការ។',
-                links: [['ទំព័រទំនាក់ទំនង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com'], ['ហ្វេសប៊ុក', 'https://www.facebook.com/itechmediaschool']]
+                links: [['ទំព័រទំនាក់ទំនង', 'contact'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com'], ['ហ្វេសប៊ុក', 'https://www.facebook.com/itechmediaschool']]
             },
             certification: {
                 text: 'I-Tech Media គឺជាដៃគូ Silver របស់ Pearson។ កម្មវិធីវិញ្ញាបនបត្រអន្តរជាតិរបស់យើងរួមមាន៖\n• Generative AI (CCS-100)\n• IT Specialist CyberSecurity (INF-105)\n• IT Specialist Software Development (PC305)\n\nកម្មវិធីនីមួយៗមានរយៈពេល 60 ម៉ោង និងរួមបញ្ចូលការរៀបចំសម្រាប់ការប្រឡង។',
-                links: [['វគ្គសិក្សាវិញ្ញាបនបត្រ', 'menu.html']]
+                links: [['វគ្គសិក្សាវិញ្ញាបនបត្រ', 'menu']]
             },
             why: {
                 text: 'ហេតុអ្វីសិស្សជ្រើសរើស I-Tech Media៖\n• ការបណ្តុះបណ្តាលពាក់ព័ន្ធនឹងឧស្សាហកម្ម ផ្អែកលើតម្រូវការទីផ្សារពិត\n• គ្រូបង្គោលមានបទពិសោធន៍ និងគាំទ្រពេញទំហឹង\n• ការរៀនអនុវត្តផ្ទាល់ដៃជាមួយគម្រោងពិត\n• មន្ទីរកុំព្យូទ័រ និងឧបករណ៍ទំនើប\n• ថ្លៃសិក្សាសមរម្យ និងកាលវិភាគបត់បែន\n• ផ្លូវទៅកាន់ឱកាសអាជីពក្នុងវិស័យ IT មេឌៀ រចនា និងច្នៃប្រឌិត',
-                links: [['ហេតុអ្វីជ្រើសរើសយើង', 'about.html'], ['មើលវគ្គសិក្សា', 'menu.html']]
+                links: [['ហេតុអ្វីជ្រើសរើសយើង', 'about'], ['មើលវគ្គសិក្សា', 'menu']]
             },
             about: {
                 text: 'I-Tech Media គឺជាមជ្ឈមណ្ឌលបណ្តុះបណ្តាលជំនាញមេឌៀ និងឌីជីថលនៅភ្នំពេញ។ យើងផ្តល់វគ្គសិក្សាក្នុងស្រុកអនុវត្តផ្ទាល់ដៃ ក្នុងកុំព្យូទ័រការិយាល័យ រ៉ូបូត រចនាក្រាហ្វិក ការថតរូប និងការថតភាពយន្ត ព្រមទាំងវិញ្ញាបនបត្រអាជីព Pearson ផ្នែក AI សន្តិសុខសាយប័រ និងការអភិវឌ្ឍន៍កម្មវិធី។',
-                links: [['អំពីយើង', 'about.html'], ['មើលវគ្គសិក្សា', 'menu.html']]
+                links: [['អំពីយើង', 'about'], ['មើលវគ្គសិក្សា', 'menu']]
             },
             details: {
                 text: 'រយៈពេលវគ្គសិក្សាមានពី 10 ដល់ 60 ម៉ោង ហើយថ្នាក់នីមួយៗមានសិស្ស 10–15 នាក់។ សរសេរឈ្មោះវគ្គសិក្សា — ឧទាហរណ៍ រ៉ូបូត ឬ រចនាក្រាហ្វិក — ហើយខ្ញុំនឹងប្រាប់រយៈពេល ចំនួនសិស្ស និងកម្មវិធីសិក្សា។',
-                links: [['មើលវគ្គសិក្សា', 'menu.html']]
+                links: [['មើលវគ្គសិក្សា', 'menu']]
             },
             instructors: {
                 text: 'គ្រូបង្គោលរបស់យើងជាអ្នកជំនាញដែលមានបទពិសោធន៍ក្នុងរចនា ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ សូមទាក់ទងយើង ប្រសិនបើអ្នកចង់ស្វែងយល់បន្ថែមអំពីក្រុមគ្រូបង្គោលរបស់យើង។',
-                links: [['ទាក់ទងយើង', 'contact.html']]
+                links: [['ទាក់ទងយើង', 'contact']]
             },
             testimonials: {
                 text: 'សិស្សរបស់យើងរៀនរចនាក្រាហ្វិក ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ អានមតិរបស់ពួកគេនៅទំព័រមតិអ្នករៀន។',
-                links: [['មតិអ្នករៀន', 'testimonial.html']]
+                links: [['មតិអ្នករៀន', 'testimonial']]
             },
             news: {
                 text: 'ការជូនដំណឹងអំពីវគ្គសិក្សា ព័ត៌មានថ្មីៗក្នុងសាលា និងរឿងជោគជ័យរបស់សិស្ស មាននៅទំព័រព័ត៌មាន និងបច្ចុប្បន្នភាព។ ព័ត៌មានចុងក្រោយគឺអំពីការចុះឈ្មោះឆមាសថ្មី។',
-                links: [['ព័ត៌មាន និងបច្ចុប្បន្នភាព', 'news.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
+                links: [['ព័ត៌មាន និងបច្ចុប្បន្នភាព', 'news'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking']]
             },
             events: {
                 text: 'កម្មវិធីនាពេលខាងមុខរួមមាន ថ្ងៃបើកទ្វារ និងថ្នាក់សាកល្បងឥតគិតថ្លៃ សិក្ខាសាលាផ្តល់ព័ត៌មានវិញ្ញាបនបត្រ IT របស់ Pearson សិក្ខាសាលាផលប័ត្រការងារច្នៃប្រឌិត និងការពិភាក្សាអាជីពចុងសប្តាហ៍។ សូមមើលទំព័រកម្មវិធីសម្រាប់កាលបរិច្ឆេទ និងម៉ោង។',
-                links: [['កម្មវិធីនាពេលខាងមុខ', 'event.html'], ['ចុះឈ្មោះ', 'booking.html']]
+                links: [['កម្មវិធីនាពេលខាងមុខ', 'event'], ['ចុះឈ្មោះ', 'booking']]
             },
             gallery: {
                 text: 'អ្នកអាចមើលរូបថតពិធីប្រគល់វិញ្ញាបនបត្រ សកម្មភាពថ្នាក់រៀន និងបរិវេណសាលានៅទំព័រវិចិត្រសាល។ ប្រើផ្ទាំងខាងលើដើម្បីជ្រើសមើលតាមប្រភេទ។',
-                links: [['វិចិត្រសាលរូបថត', 'gallery.html']]
+                links: [['វិចិត្រសាលរូបថត', 'gallery']]
             },
             human: {
                 text: 'បាទ/ចាស — ក្រុមការងារយើងអាចជួយអ្នកដោយផ្ទាល់៖\n• ទូរស័ព្ទ៖ (+855) 096 582 8662 / 092 426 205\n• អ៊ីមែល៖ info@itechmediakh.com\n\nអ្នកក៏អាចផ្ញើសារតាមទំព័រទំនាក់ទំនង។',
-                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com']]
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com']]
             },
             thanks: {
                 text: 'មិនអីទេ! តើមានអ្វីទៀតដែលខ្ញុំអាចជួយបាន?'
@@ -184,7 +184,7 @@
             },
             fallback: {
                 text: 'សូមអភ័យទោស ខ្ញុំមិនទាន់យល់សំណួរនេះទេ។ ខ្ញុំអាចជួយអំពីវគ្គសិក្សា តម្លៃ ការចុះឈ្មោះ ម៉ោងរៀន ទីតាំង ហេតុអ្វីជ្រើសរើសយើង និងទំនាក់ទំនង។ សម្រាប់រឿងផ្សេង សូមទាក់ទងក្រុមការងារយើង៖',
-                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com']]
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com']]
             }
         }
     };

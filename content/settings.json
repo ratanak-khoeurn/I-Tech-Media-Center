@@ -51,10 +51,10 @@
         "text_km": "ការបណ្តុះបណ្តាល Microsoft Office និង Google Workspace 60 ម៉ោង ចន្ទ–សុក្រ ម៉ោង 6:00–7:30 ល្ងាច។ ថ្នាក់ថ្មីចាប់ផ្តើម 16 វិច្ឆិកា 2026។",
         "cta_en": "Enroll now",
         "cta_km": "ចុះឈ្មោះឥឡូវ",
-        "cta_url": "booking.html",
+        "cta_url": "booking",
         "secondary_en": "View courses",
         "secondary_km": "មើលវគ្គសិក្សា",
-        "secondary_url": "menu.html"
+        "secondary_url": "menu"
       },
       {
         "image": "promo-graphic-design.jpg",
@@ -68,10 +68,10 @@
         "text_km": "Photoshop, Illustrator និង InDesign — ការរៀបចំពណ៌ អក្សរ ប្លង់ និងគម្រោងផលប័ត្រ។ 60 ម៉ោង ចន្ទ–សុក្រ ម៉ោង 6:00–7:30 ល្ងាច។",
         "cta_en": "Enroll now",
         "cta_km": "ចុះឈ្មោះឥឡូវ",
-        "cta_url": "booking.html",
+        "cta_url": "booking",
         "secondary_en": "View courses",
         "secondary_km": "មើលវគ្គសិក្សា",
-        "secondary_url": "menu.html"
+        "secondary_url": "menu"
       },
       {
         "image": "promo-photography.jpg",
@@ -85,10 +85,10 @@
         "text_km": "រៀនមូលដ្ឋានកាមេរ៉ា ពន្លឺ និងការរៀបចំរូប។ 20 ម៉ោង រយៈពេល 4 សប្តាហ៍ សៅរ៍ និងអាទិត្យ ម៉ោង 8:30–11:30 ព្រឹក។",
         "cta_en": "Enroll now",
         "cta_km": "ចុះឈ្មោះឥឡូវ",
-        "cta_url": "booking.html",
+        "cta_url": "booking",
         "secondary_en": "View courses",
         "secondary_km": "មើលវគ្គសិក្សា",
-        "secondary_url": "menu.html"
+        "secondary_url": "menu"
       },
       {
         "image": "promo-robotics.jpg",
@@ -102,10 +102,10 @@
         "text_km": "អាយុ 7–17 ឆ្នាំ។ 12 សប្តាហ៍ រៀនរាល់ថ្ងៃសៅរ៍ ម៉ោង 8:30–10:30 ព្រឹក បង្រៀនជាភាសាអង់គ្លេស។",
         "cta_en": "Enroll now",
         "cta_km": "ចុះឈ្មោះឥឡូវ",
-        "cta_url": "booking.html",
+        "cta_url": "booking",
         "secondary_en": "View courses",
         "secondary_km": "មើលវគ្គសិក្សា",
-        "secondary_url": "menu.html"
+        "secondary_url": "menu"
       }
     ]
   }

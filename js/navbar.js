@@ -1,19 +1,17 @@
 (function () {
-    var file = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
-    if (!/\.html?$/.test(file)) {
-        file = 'index.html';
-    }
+    var page = (window.location.pathname.split('/').pop() || 'index').toLowerCase().replace(/\.html?$/, '') || 'index';
 
-    var pages = ['booking.html', 'team.html', 'testimonial.html', 'news.html', 'event.html', 'promotion.html', 'partner.html', 'gallery.html'];
-    var onPages = pages.indexOf(file) !== -1;
+    var pages = ['booking', 'team', 'testimonial', 'news', 'event', 'promotion', 'partner', 'gallery'];
+    var onPages = pages.indexOf(page) !== -1;
 
-    function navLink(href, label) {
-        return '<a href="' + href + '" class="nav-item nav-link' + (file === href ? ' active' : '') + '">' + label + '</a>';
+    function navLink(href, label, key) {
+        var active = page === (key || href);
+        return '<a href="' + href + '" class="nav-item nav-link' + (active ? ' active' : '') + '">' + label + '</a>';
     }
 
     var html = [
         '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">',
-        '    <a href="index.html" class="navbar-brand p-0">',
+        '    <a href="./" class="navbar-brand p-0">',
         '        <div class="brand-logos d-flex justify-content-center align-items-center">',
         '            <img src="img/itech-logo.png" alt="I-Tech Media" class="brand-logo itech-logo">',
         '            <div class="logo-divider"></div>',
@@ -25,23 +23,23 @@
         '    </button>',
         '    <div class="collapse navbar-collapse" id="navbarCollapse">',
         '        <div class="navbar-nav ms-auto py-0 pe-4">',
-        '            ' + navLink('index.html', 'Home'),
-        '            ' + navLink('about.html', 'About'),
-        '            ' + navLink('menu.html', 'Courses'),
+        '            ' + navLink('./', 'Home', 'index'),
+        '            ' + navLink('about', 'About'),
+        '            ' + navLink('menu', 'Courses'),
         '            <div class="nav-item dropdown">',
         '                <a href="#" class="nav-link dropdown-toggle' + (onPages ? ' active' : '') + '" data-bs-toggle="dropdown">Pages</a>',
         '                <div class="dropdown-menu m-0">',
-        '                    <a href="booking.html" class="dropdown-item">Enroll</a>',
-        '                    <a href="team.html" class="dropdown-item" hidden>Instructors</a>',
-        '                    <a href="testimonial.html" class="dropdown-item">Testimonials</a>',
-        '                    <a href="news.html" class="dropdown-item">News &amp; Updates</a>',
-        '                    <a href="event.html" class="dropdown-item">Events</a>',
-        '                    <a href="promotion.html" class="dropdown-item">Promotions</a>',
-        '                    <a href="gallery.html" class="dropdown-item">Gallery</a>',
-        '                    <a href="partner.html" class="dropdown-item">Partners</a>',
+        '                    <a href="booking" class="dropdown-item">Enroll</a>',
+        '                    <a href="team" class="dropdown-item" hidden>Instructors</a>',
+        '                    <a href="testimonial" class="dropdown-item">Testimonials</a>',
+        '                    <a href="news" class="dropdown-item">News &amp; Updates</a>',
+        '                    <a href="event" class="dropdown-item">Events</a>',
+        '                    <a href="promotion" class="dropdown-item">Promotions</a>',
+        '                    <a href="gallery" class="dropdown-item">Gallery</a>',
+        '                    <a href="partner" class="dropdown-item">Partners</a>',
         '                </div>',
         '            </div>',
-        '            ' + navLink('contact.html', 'Contact'),
+        '            ' + navLink('contact', 'Contact'),
         '            <div class="nav-item dropdown language-switcher">',
         '                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-label="Change language"><i class="fa fa-globe me-1"></i><span class="lang-label">EN</span></a>',
         '                <div class="dropdown-menu m-0">',
@@ -50,7 +48,7 @@
         '                </div>',
         '            </div>',
         '        </div>',
-        '        <a href="booking.html" class="btn btn-primary py-2 px-4">Enroll Now</a>',
+        '        <a href="booking" class="btn btn-primary py-2 px-4">Enroll Now</a>',
         '    </div>',
         '</nav>'
     ].join('\n');

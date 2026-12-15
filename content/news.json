@@ -13,10 +13,10 @@
       "excerpt_km": "ចុះឈ្មោះក្នុងកម្មវិធីរចនាក្រាហ្វិក កាត់តវីដេអូ ចលនា 3D ឬវិញ្ញាបនបត្រ IT។ មានថ្នាក់ព្រឹក ល្ងាច និងចុងសប្តាហ៍។",
       "link_label_en": "Enroll online",
       "link_label_km": "ចុះឈ្មោះតាមអនឡាញ",
-      "link": "booking.html",
+      "link": "booking",
       "second_link_label_en": "View courses",
       "second_link_label_km": "មើលវគ្គសិក្សា",
-      "second_link": "menu.html"
+      "second_link": "menu"
     },
     {
       "featured": false,
@@ -29,7 +29,7 @@
       "excerpt_km": "រៀបចំខ្លួនសម្រាប់ការប្រឡងវិញ្ញាបនបត្រ Microsoft និង IT Specialist ជាមួយការបណ្តុះបណ្តាលណែនាំ និងការអនុវត្ត។",
       "link_label_en": "Read more",
       "link_label_km": "អានបន្ថែម",
-      "link": "menu.html"
+      "link": "menu"
     },
     {
       "featured": false,
@@ -42,7 +42,7 @@
       "excerpt_km": "អនុវត្តលើគម្រោងពិត ក្នុងមន្ទីរកុំព្យូទ័រ និងមេឌៀរបស់យើង ជាមួយគ្រូបង្គោលដែលមានបទពិសោធន៍។",
       "link_label_en": "Read more",
       "link_label_km": "អានបន្ថែម",
-      "link": "menu.html"
+      "link": "menu"
     },
     {
       "featured": false,
@@ -55,7 +55,7 @@
       "excerpt_km": "កសាងផលប័ត្រការងារ និងទទួលបានការណែនាំសម្រាប់ការងារឌីជីថល។",
       "link_label_en": "Read more",
       "link_label_km": "អានបន្ថែម",
-      "link": "about.html"
+      "link": "about"
     }
   ]
 }

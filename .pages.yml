@@ -61,7 +61,7 @@ content:
             type: string
           - name: cta_url
             label: Button link
-            description: Page the button opens, for example menu.html
+            description: Page the button opens, for example menu
             type: string
           - name: secondary_en
             label: Second button text (English, optional)
@@ -241,7 +241,7 @@ content:
                 type: string
               - name: cta_url
                 label: Button link
-                description: Page the button opens, for example booking.html
+                description: Page the button opens, for example booking
                 type: string
               - name: secondary_en
                 label: Second link (English)
@@ -385,7 +385,7 @@ content:
           - name: link
             label: Button link
             type: string
-            description: e.g. booking.html or https://...
+            description: e.g. booking or https://...
           - name: second_link_label_en
             label: Second button text (English, optional)
             type: string
