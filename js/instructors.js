@@ -1,10 +1,4 @@
 (function () {
-    var SOCIAL = {
-        facebook: 'https://www.facebook.com/itechmediaschool',
-        linkedin: 'https://www.linkedin.com/company/itechmediacam/',
-        youtube: 'https://www.youtube.com/@i-techmedia_school'
-    };
-
     // Static fallback; content/instructors.json re-renders this via js/cms.js.
     var PEOPLE = [
         {
@@ -50,8 +44,7 @@
             '    data-search="' + esc([person.name, person.role, person.subject, person.bio].join(' ')) + '">',
             '    <article class="team-item text-center" role="button" tabindex="0" aria-haspopup="dialog" data-instructor',
             '        data-name="' + esc(person.name) + '" data-role="' + esc(person.role) + '" data-subject="' + esc(person.subject) + '"',
-            '        data-photo="img/' + esc(person.photo) + '" data-bio="' + esc(person.bio) + '"',
-            '        data-facebook="' + esc(SOCIAL.facebook) + '" data-linkedin="' + esc(SOCIAL.linkedin) + '" data-youtube="' + esc(SOCIAL.youtube) + '">',
+            '        data-photo="img/' + esc(person.photo) + '" data-bio="' + esc(person.bio) + '">',
             '        <div class="team-photo">',
             '            <img class="img-fluid" src="img/' + esc(person.photo) + '" alt="' + esc(alt) + '" loading="lazy">',
             '        </div>',
@@ -99,7 +92,6 @@
         '                        <span class="instructor-modal-role" data-instructor-role></span>',
         '                        <span class="instructor-modal-subject" data-instructor-subject></span>',
         '                        <p class="instructor-modal-bio" data-instructor-bio></p>',
-        '                        <div class="instructor-modal-social d-flex flex-wrap gap-2" data-instructor-social></div>',
         '                    </div>',
         '                </div>',
         '            </div>',
@@ -114,11 +106,6 @@
     }
 
     var modalEl = document.getElementById('instructorModal');
-    var socials = [
-        ['facebook', 'fab fa-facebook-f', 'Facebook'],
-        ['linkedin', 'fab fa-linkedin-in', 'LinkedIn'],
-        ['youtube', 'fab fa-youtube', 'YouTube']
-    ];
 
     function openCard(cardEl) {
         if (!modalEl || !window.bootstrap) return;
@@ -129,7 +116,6 @@
 
         var photo = modalEl.querySelector('[data-instructor-photo]');
         var bio = modalEl.querySelector('[data-instructor-bio]');
-        var box = modalEl.querySelector('[data-instructor-social]');
 
         photo.src = data('photo');
         photo.alt = data('name');
@@ -138,11 +124,6 @@
         modalEl.querySelector('[data-instructor-subject]').textContent = data('subject');
         bio.textContent = data('bio');
         bio.hidden = !data('bio');
-        box.innerHTML = socials.map(function (entry) {
-            var url = data(entry[0]);
-            if (!url) return '';
-            return '<a class="btn btn-square btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="' + entry[2] + '"><i class="' + entry[1] + '"></i></a>';
-        }).join('');
 
         (window.bootstrap.Modal.getInstance(modalEl) || new window.bootstrap.Modal(modalEl)).show();
     }

@@ -53,8 +53,6 @@
         'Earn credentials that employers in Cambodia and abroad recognize.': 'ទទួលបានលិខិតបញ្ជាក់ដែលនិយោជកក្នុងកម្ពុជា និងក្រៅប្រទេសទទួលស្គាល់។',
         'I-Tech Media is a media and digital skills training center in Phnom Penh specializing in IT education and professional certification programs.': 'I-Tech Media គឺជាមជ្ឈមណ្ឌលបណ្តុះបណ្តាលជំនាញមេឌៀ និងឌីជីថលនៅភ្នំពេញ ដែលឯកទេសលើការអប់រំ IT និងកម្មវិធីវិញ្ញាបនបត្រអាជីព។',
         'Our mission is to empower a new generation of Cambodian professionals with high-quality, practical and affordable IT and digital media training.': 'បេសកកម្មរបស់យើងគឺផ្តល់អំណាចដល់ជំនាន់ថ្មីនៃអ្នកជំនាញកម្ពុជា តាមរយៈការបណ្តុះបណ្តាល IT និងមេឌៀឌីជីថល ដែលមានគុណភាពខ្ពស់ ជាក់ស្តែង និងតម្លៃសមរម្យ។',
-        'Years of': 'ឆ្នាំនៃ',
-        'Experience': 'បទពិសោធន៍',
         'Courses &': 'វគ្គសិក្សា &',
         'Programs': 'កម្មវិធី',
         'Read More': 'អានបន្ថែម',

@@ -46,8 +46,6 @@
       "                <p data-setting=\"hours_weekday\">8:00 AM - 7:30 PM</p>",
       '                <h5 class="text-light fw-normal" data-setting="hours_saturday_label">Saturday</h5>',
       "                <p data-setting=\"hours_saturday\">8:30 AM - 11:30 AM</p>",
-      '                <h5 class="text-light fw-normal" data-setting="hours_sunday_label">Sunday</h5>',
-      "                <p data-setting=\"hours_sunday\">Close</p>",
       "            </div>",
       "        </div>",
       "    </div>",
