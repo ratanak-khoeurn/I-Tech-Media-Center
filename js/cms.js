@@ -10,7 +10,6 @@
         en: {
             duration: 'Duration',
             classSize: 'Class Size',
-            tuition: 'Tuition',
             enroll: 'Enroll Now',
             programs: 'Programs',
             certifications: 'Certifications',
@@ -21,7 +20,6 @@
         km: {
             duration: 'រយៈពេល',
             classSize: 'ចំនួនសិស្សក្នុងថ្នាក់',
-            tuition: 'ថ្លៃសិក្សា',
             enroll: 'ចុះឈ្មោះឥឡូវ',
             programs: 'កម្មវិធី',
             certifications: 'វិញ្ញាបនបត្រ',
@@ -104,7 +102,6 @@
         var points = lines(text(course, 'points')).map(function (point) {
             return '<li>' + esc(point) + '</li>';
         }).join('');
-        var note = text(course, 'note');
         return [
             '<div class="col-xl-4 col-md-6" data-filter-item data-category="' + esc(courseCategory(course)) + '">',
             '  <article class="course-card">',
@@ -120,9 +117,7 @@
             '      <div class="course-meta">',
             '        <span><i class="fa fa-clock" aria-hidden="true"></i><strong>' + esc(text(course, 'duration')) + '</strong><small>' + esc(LABELS[lang].duration) + '</small></span>',
             '        <span><i class="fa fa-users" aria-hidden="true"></i><strong>' + esc(text(course, 'class_size')) + '</strong><small>' + esc(LABELS[lang].classSize) + '</small></span>',
-            '        <span><i class="fa fa-tag" aria-hidden="true"></i><strong>' + esc(course.tuition) + '</strong><small>' + esc(LABELS[lang].tuition) + '</small></span>',
             '      </div>',
-            note ? '      <p class="course-note">' + esc(note) + '</p>' : '',
             '    </div>',
             '    <a class="course-cta" href="booking.html">' + esc(LABELS[lang].enroll) + ' <i class="fa fa-arrow-right" aria-hidden="true"></i></a>',
             '  </article>',

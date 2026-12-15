@@ -4,12 +4,12 @@
 
     var departments = {
         general: {
-            to: 'itechmediabusiness@gmail.com',
+            to: 'info@itechmediakh.com',
             cc: ''
         },
         hr: {
-            to: 'h.kakada@itechmediakh.com',
-            cc: 'k.sereykosal@itechmediakh.com,d.sakmai@itechmediakh.com'
+            to: 'hr@itechmediakh.com',
+            cc: ''
         }
     };
 

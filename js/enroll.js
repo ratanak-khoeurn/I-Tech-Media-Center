@@ -2,7 +2,7 @@
     var form = document.getElementById('enroll-form');
     if (!form) return;
 
-    var mailEndpoint = 'itechmediabusiness@gmail.com';
+    var mailEndpoint = 'info@itechmediakh.com';
 
     // The CRM keeps the application; the mail copy is a backup that costs nothing to lose.
     // Both values are public by nature — the CRM also checks the honeypot and throttles.

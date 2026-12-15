@@ -12,7 +12,7 @@
             welcome: "Hi! I'm the I-Tech Media assistant. Ask me about any course — fees, duration or curriculum — and I'll answer for that course.",
             chips: ['Courses', 'Course fees', 'Enroll', 'Why choose us', 'Contact'],
             courseLinks: [['View course details', 'menu.html'], ['Enroll online', 'booking.html']],
-            feeLinks: [['View all course fees', 'menu.html'], ['Enroll online', 'booking.html']]
+            feeLinks: [['Contact us for fees', 'contact.html'], ['Enroll online', 'booking.html']]
         },
         km: {
             title: 'ជំនួយការ I-Tech Media',
@@ -24,7 +24,7 @@
             welcome: 'សួស្តី! ខ្ញុំជាជំនួយការរបស់ I-Tech Media។ សួរអំពីវគ្គសិក្សាណាមួយ — តម្លៃ រយៈពេល ឬកម្មវិធីសិក្សា — ហើយខ្ញុំនឹងឆ្លើយសម្រាប់វគ្គនោះ។',
             chips: ['វគ្គសិក្សា', 'តម្លៃវគ្គសិក្សា', 'ចុះឈ្មោះ', 'ហេតុអ្វីជ្រើសរើសយើង', 'ទំនាក់ទំនង'],
             courseLinks: [['មើលវគ្គសិក្សា', 'menu.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']],
-            feeLinks: [['មើលតម្លៃវគ្គសិក្សាទាំងអស់', 'menu.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
+            feeLinks: [['ទាក់ទងសម្រាប់តម្លៃ', 'contact.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
         }
     };
 
@@ -34,7 +34,7 @@
                 text: "Hi! I'm the I-Tech Media assistant. Ask me about courses, enrollment, fees, schedules, location or contact details."
             },
             courses: {
-                text: "Here's what you can study at I-Tech Media:\n• Local: Computer Office, Robotics, Graphic Design, Photography (Beginner & Professional), Cinematography\n• International (Pearson): Generative AI, CyberSecurity, Software Development\n\nName any course and I'll tell you its duration, class size, curriculum and fee.",
+                text: "Here's what you can study at I-Tech Media:\n• Local: Computer Office, Robotics, Graphic Design, Photography (Beginner & Professional), Cinematography\n• International (Pearson): Generative AI, CyberSecurity, Software Development\n\nName any course and I'll tell you its duration, class size and curriculum.",
                 links: [['Full course list', 'menu.html'], ['Enroll online', 'booking.html']]
             },
             enrollment: {
@@ -42,8 +42,8 @@
                 links: [['Enroll online', 'booking.html'], ['Contact us', 'contact.html']]
             },
             fees: {
-                text: "Tuition is shown on each course card: local programs range from $40 to $320, and Pearson certification programs are $300. Photography for Professional also offers a $100 per-session option.",
-                links: [['View course fees', 'menu.html'], ['Contact us', 'contact.html']]
+                text: "Tuition varies by program and intake. Please contact our team for the current fee and payment options for the course you're interested in — we're happy to help.",
+                links: [['Contact us', 'contact.html'], ['Enroll online', 'booking.html']]
             },
             schedule: {
                 text: "Office hours:\n• Monday–Friday: 8:00 AM – 7:30 PM\n• Saturday–Sunday: 8:30 AM – 11:30 AM\n\nClasses are available in morning, evening and weekend sessions. Contact us for the timetable of your course.",
@@ -54,8 +54,8 @@
                 links: [['Contact & map', 'contact.html']]
             },
             contact: {
-                text: "You can reach us at:\n• Phone: (+855) 096 582 8662 / 092 426 205\n• Email: itechmediabusiness@gmail.com\n• Facebook: I-Tech Media School\n\nOur team usually replies during office hours.",
-                links: [['Contact page', 'contact.html'], ['Email us', 'mailto:itechmediabusiness@gmail.com'], ['Facebook', 'https://www.facebook.com/itechmediaschool']]
+                text: "You can reach us at:\n• Phone: (+855) 096 582 8662 / 092 426 205\n• Email: info@itechmediakh.com\n• Facebook: I-Tech Media School\n\nOur team usually replies during office hours.",
+                links: [['Contact page', 'contact.html'], ['Email us', 'mailto:info@itechmediakh.com'], ['Facebook', 'https://www.facebook.com/itechmediaschool']]
             },
             certification: {
                 text: "I-Tech Media is a Pearson Silver Partner. Our international certification tracks are:\n• Generative AI (CCS-100)\n• IT Specialist CyberSecurity (INF-105)\n• IT Specialist Software Development (PC305)\n\nEach program is 60 hours and includes exam preparation.",
@@ -70,7 +70,7 @@
                 links: [['About us', 'about.html'], ['View courses', 'menu.html']]
             },
             details: {
-                text: "Course length ranges from 10 to 60 hours, and classes have 10–15 students. Tell me a course name — for example Robotics or Graphic Design — and I'll give you its duration, class size, curriculum and fee.",
+                text: "Course length ranges from 10 to 60 hours, and classes have 10–15 students. Tell me a course name — for example Robotics or Graphic Design — and I'll give you its duration, class size and curriculum.",
                 links: [['View course details', 'menu.html']]
             },
             instructors: {
@@ -94,8 +94,8 @@
                 links: [['Photo gallery', 'gallery.html']]
             },
             human: {
-                text: "Sure — our team can help you directly:\n• Phone: (+855) 096 582 8662 / 092 426 205\n• Email: itechmediabusiness@gmail.com\n\nYou can also send a message from the contact page.",
-                links: [['Contact us', 'contact.html'], ['Email us', 'mailto:itechmediabusiness@gmail.com']]
+                text: "Sure — our team can help you directly:\n• Phone: (+855) 096 582 8662 / 092 426 205\n• Email: info@itechmediakh.com\n\nYou can also send a message from the contact page.",
+                links: [['Contact us', 'contact.html'], ['Email us', 'mailto:info@itechmediakh.com']]
             },
             thanks: {
                 text: "You're welcome! Anything else I can help you with?"
@@ -105,7 +105,7 @@
             },
             fallback: {
                 text: "I'm not sure about that yet. I can help with courses, fees, enrollment, schedules, location, why choose us and contact details. For anything else, please reach our team:",
-                links: [['Contact us', 'contact.html'], ['Email us', 'mailto:itechmediabusiness@gmail.com']]
+                links: [['Contact us', 'contact.html'], ['Email us', 'mailto:info@itechmediakh.com']]
             }
         },
         km: {
@@ -113,7 +113,7 @@
                 text: 'សួស្តី! ខ្ញុំជាជំនួយការរបស់ I-Tech Media។ សួរខ្ញុំអំពីវគ្គសិក្សា ការចុះឈ្មោះ តម្លៃ ម៉ោងរៀន ទីតាំង ឬទំនាក់ទំនង។'
             },
             courses: {
-                text: 'អ្វីដែលអ្នកអាចរៀននៅ I-Tech Media៖\n• ក្នុងស្រុក៖ កុំព្យូទ័រការិយាល័យ រ៉ូបូត រចនាក្រាហ្វិក ការថតរូប (ថ្នាក់ដំបូង និងអាជីព) និងការថតភាពយន្ត\n• អន្តរជាតិ (Pearson)៖ បញ្ញាសិប្បនិម្មិតបង្កើត សន្តិសុខសាយប័រ និងការអភិវឌ្ឍន៍កម្មវិធី\n\nសរសេរឈ្មោះវគ្គសិក្សាណាមួយ ហើយខ្ញុំនឹងប្រាប់អំពីរយៈពេល ចំនួនសិស្ស កម្មវិធីសិក្សា និងតម្លៃ។',
+                text: 'អ្វីដែលអ្នកអាចរៀននៅ I-Tech Media៖\n• ក្នុងស្រុក៖ កុំព្យូទ័រការិយាល័យ រ៉ូបូត រចនាក្រាហ្វិក ការថតរូប (ថ្នាក់ដំបូង និងអាជីព) និងការថតភាពយន្ត\n• អន្តរជាតិ (Pearson)៖ បញ្ញាសិប្បនិម្មិតបង្កើត សន្តិសុខសាយប័រ និងការអភិវឌ្ឍន៍កម្មវិធី\n\nសរសេរឈ្មោះវគ្គសិក្សាណាមួយ ហើយខ្ញុំនឹងប្រាប់អំពីរយៈពេល ចំនួនសិស្ស និងកម្មវិធីសិក្សា។',
                 links: [['វគ្គសិក្សាទាំងអស់', 'menu.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
             },
             enrollment: {
@@ -121,8 +121,8 @@
                 links: [['ចុះឈ្មោះតាមអនឡាញ', 'booking.html'], ['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html']]
             },
             fees: {
-                text: 'តម្លៃសិក្សាត្រូវបានបង្ហាញនៅលើកាតវគ្គសិក្សានីមួយៗ៖ កម្មវិធីក្នុងស្រុកមានចាប់ពី $40 ដល់ $320 ហើយកម្មវិធីវិញ្ញាបនបត្រ Pearson គឺ $300។ ការថតរូបអាជីពក៏មានជម្រើសបង់ $100 ក្នុងមួយវគ្គផងដែរ។',
-                links: [['មើលតម្លៃវគ្គសិក្សា', 'menu.html'], ['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html']]
+                text: 'តម្លៃសិក្សាអាចប្រែប្រួលតាមកម្មវិធី និងវគ្គសិក្សា។ សូមទាក់ទងក្រុមការងារយើង ដើម្បីស្វែងយល់អំពីតម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់សម្រាប់វគ្គដែលអ្នកចាប់អារម្មណ៍ — យើងរីករាយក្នុងការជួយ។',
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ចុះឈ្មោះតាមអនឡាញ', 'booking.html']]
             },
             schedule: {
                 text: 'ម៉ោងធ្វើការ៖\n• ចន្ទ - សុក្រ៖ 8:00 ព្រឹក – 7:30 ល្ងាច\n• សៅរ៍ - អាទិត្យ៖ 8:30 ព្រឹក – 11:30 ព្រឹក\n\nថ្នាក់រៀនមានវេនព្រឹក ល្ងាច និងចុងសប្តាហ៍។ សូមទាក់ទងយើងសម្រាប់កាលវិភាគវគ្គសិក្សារបស់អ្នក។',
@@ -133,8 +133,8 @@
                 links: [['ផែនទី និងទំនាក់ទំនង', 'contact.html']]
             },
             contact: {
-                text: 'អ្នកអាចទាក់ទងយើងតាម៖\n• ទូរស័ព្ទ៖ (+855) 096 582 8662 / 092 426 205\n• អ៊ីមែល៖ itechmediabusiness@gmail.com\n• ហ្វេសប៊ុក៖ I-Tech Media School\n\nក្រុមការងារយើងឆ្លើយតបក្នុងម៉ោងធ្វើការ។',
-                links: [['ទំព័រទំនាក់ទំនង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:itechmediabusiness@gmail.com'], ['ហ្វេសប៊ុក', 'https://www.facebook.com/itechmediaschool']]
+                text: 'អ្នកអាចទាក់ទងយើងតាម៖\n• ទូរស័ព្ទ៖ (+855) 096 582 8662 / 092 426 205\n• អ៊ីមែល៖ info@itechmediakh.com\n• ហ្វេសប៊ុក៖ I-Tech Media School\n\nក្រុមការងារយើងឆ្លើយតបក្នុងម៉ោងធ្វើការ។',
+                links: [['ទំព័រទំនាក់ទំនង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com'], ['ហ្វេសប៊ុក', 'https://www.facebook.com/itechmediaschool']]
             },
             certification: {
                 text: 'I-Tech Media គឺជាដៃគូ Silver របស់ Pearson។ កម្មវិធីវិញ្ញាបនបត្រអន្តរជាតិរបស់យើងរួមមាន៖\n• Generative AI (CCS-100)\n• IT Specialist CyberSecurity (INF-105)\n• IT Specialist Software Development (PC305)\n\nកម្មវិធីនីមួយៗមានរយៈពេល 60 ម៉ោង និងរួមបញ្ចូលការរៀបចំសម្រាប់ការប្រឡង។',
@@ -149,7 +149,7 @@
                 links: [['អំពីយើង', 'about.html'], ['មើលវគ្គសិក្សា', 'menu.html']]
             },
             details: {
-                text: 'រយៈពេលវគ្គសិក្សាមានពី 10 ដល់ 60 ម៉ោង ហើយថ្នាក់នីមួយៗមានសិស្ស 10–15 នាក់។ សរសេរឈ្មោះវគ្គសិក្សា — ឧទាហរណ៍ រ៉ូបូត ឬ រចនាក្រាហ្វិក — ហើយខ្ញុំនឹងប្រាប់រយៈពេល ចំនួនសិស្ស កម្មវិធីសិក្សា និងតម្លៃ។',
+                text: 'រយៈពេលវគ្គសិក្សាមានពី 10 ដល់ 60 ម៉ោង ហើយថ្នាក់នីមួយៗមានសិស្ស 10–15 នាក់។ សរសេរឈ្មោះវគ្គសិក្សា — ឧទាហរណ៍ រ៉ូបូត ឬ រចនាក្រាហ្វិក — ហើយខ្ញុំនឹងប្រាប់រយៈពេល ចំនួនសិស្ស និងកម្មវិធីសិក្សា។',
                 links: [['មើលវគ្គសិក្សា', 'menu.html']]
             },
             instructors: {
@@ -173,8 +173,8 @@
                 links: [['វិចិត្រសាលរូបថត', 'gallery.html']]
             },
             human: {
-                text: 'បាទ/ចាស — ក្រុមការងារយើងអាចជួយអ្នកដោយផ្ទាល់៖\n• ទូរស័ព្ទ៖ (+855) 096 582 8662 / 092 426 205\n• អ៊ីមែល៖ itechmediabusiness@gmail.com\n\nអ្នកក៏អាចផ្ញើសារតាមទំព័រទំនាក់ទំនង។',
-                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:itechmediabusiness@gmail.com']]
+                text: 'បាទ/ចាស — ក្រុមការងារយើងអាចជួយអ្នកដោយផ្ទាល់៖\n• ទូរស័ព្ទ៖ (+855) 096 582 8662 / 092 426 205\n• អ៊ីមែល៖ info@itechmediakh.com\n\nអ្នកក៏អាចផ្ញើសារតាមទំព័រទំនាក់ទំនង។',
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com']]
             },
             thanks: {
                 text: 'មិនអីទេ! តើមានអ្វីទៀតដែលខ្ញុំអាចជួយបាន?'
@@ -184,7 +184,7 @@
             },
             fallback: {
                 text: 'សូមអភ័យទោស ខ្ញុំមិនទាន់យល់សំណួរនេះទេ។ ខ្ញុំអាចជួយអំពីវគ្គសិក្សា តម្លៃ ការចុះឈ្មោះ ម៉ោងរៀន ទីតាំង ហេតុអ្វីជ្រើសរើសយើង និងទំនាក់ទំនង។ សម្រាប់រឿងផ្សេង សូមទាក់ទងក្រុមការងារយើង៖',
-                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:itechmediabusiness@gmail.com']]
+                links: [['ទំនាក់ទំនងមកកាន់ពួកយើង', 'contact.html'], ['ផ្ញើអ៊ីមែល', 'mailto:info@itechmediakh.com']]
             }
         }
     };
@@ -194,108 +194,108 @@
             id: 'office',
             kw: ['computer office', 'office course', 'microsoft office', 'google gsuite', 'excel', 'powerpoint', 'word', 'office', 'co', 'កុំព្យូទ័រការិយាល័យ', 'អូហ្វីស', 'កុំព្យូទ័រ'],
             en: {
-                answer: "Computer Office Course (CO) — Computer Skills\n• Curriculum: Microsoft Office + Google GSuite\n• Duration: 60 hours\n• Class size: 15 students\n• Tuition: $45.00\n\nYou'll build everyday office skills in Word, Excel, PowerPoint, Google Workspace and professional email — ready for real workplace tasks.",
-                fee: 'Computer Office Course costs $45.00 for the full 60-hour program, with 15 students per class.'
+                answer: "Computer Office Course (CO) — Computer Skills\n• Curriculum: Microsoft Office + Google GSuite\n• Duration: 60 hours\n• Class size: 15 students\n\nYou'll build everyday office skills in Word, Excel, PowerPoint, Google Workspace and professional email — ready for real workplace tasks.",
+                fee: 'Tuition for the Computer Office Course varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'វគ្គសិក្សាកុំព្យូទ័រការិយាល័យ (CO) — ជំនាញកុំព្យូទ័រ\n• កម្មវិធីសិក្សា៖ Microsoft Office + Google GSuite\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n• តម្លៃ៖ $45.00\n\nអ្នកនឹងកសាងជំនាញការិយាល័យប្រចាំថ្ងៃក្នុង Word, Excel, PowerPoint, Google Workspace និងអ៊ីមែលវិជ្ជាជីវៈ — ត្រៀមសម្រាប់ការងារពិតប្រាកដ។',
-                fee: 'វគ្គសិក្សាកុំព្យូទ័រការិយាល័យមានតម្លៃ $45.00 សម្រាប់កម្មវិធីពេញ 60 ម៉ោង ដោយមានសិស្ស 15 នាក់ក្នុងមួយថ្នាក់។'
+                answer: 'វគ្គសិក្សាកុំព្យូទ័រការិយាល័យ (CO) — ជំនាញកុំព្យូទ័រ\n• កម្មវិធីសិក្សា៖ Microsoft Office + Google GSuite\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n\nអ្នកនឹងកសាងជំនាញការិយាល័យប្រចាំថ្ងៃក្នុង Word, Excel, PowerPoint, Google Workspace និងអ៊ីមែលវិជ្ជាជីវៈ — ត្រៀមសម្រាប់ការងារពិតប្រាកដ។',
+                fee: 'តម្លៃសិក្សាវគ្គកុំព្យូទ័រការិយាល័យអាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'robotics',
             kw: ['robotics', 'robotics course', 'robot', 'microbit', 'microbits', 'arduino', 'rb', 'រ៉ូបូត'],
             en: {
-                answer: "Robotics Course (RB) — Technical Skills\n• Curriculum: Microbits, Arduino and more\n• Duration: 12 weeks (24 hours)\n• Class size: 10 students\n• Tuition: $320.00\n\nYou'll learn electronics and robotics fundamentals, build and program Microbit and Arduino projects, and solve real hardware challenges.",
-                fee: 'Robotics Course costs $320.00 for the full 12-week program (24 hours), with 10 students per class.'
+                answer: "Robotics Course (RB) — Technical Skills\n• Curriculum: Microbits, Arduino and more\n• Duration: 12 weeks (24 hours)\n• Class size: 10 students\n\nYou'll learn electronics and robotics fundamentals, build and program Microbit and Arduino projects, and solve real hardware challenges.",
+                fee: 'Tuition for the Robotics Course varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'វគ្គសិក្សារ៉ូបូត (RB) — ជំនាញបច្ចេកទេស\n• កម្មវិធីសិក្សា៖ Microbit, Arduino និងច្រើនទៀត\n• រយៈពេល៖ 12 សប្តាហ៍ (24 ម៉ោង)\n• ចំនួនសិស្ស៖ 10 នាក់\n• តម្លៃ៖ $320.00\n\nអ្នកនឹងរៀនមូលដ្ឋានអេឡិចត្រូនិក និងរ៉ូបូត កសាង និងសរសេរកូដគម្រោង Microbit និង Arduino ព្រមទាំងដោះស្រាយបញ្ហាហាដវែរពិតប្រាកដ។',
-                fee: 'វគ្គសិក្សារ៉ូបូតមានតម្លៃ $320.00 សម្រាប់កម្មវិធីពេញ 12 សប្តាហ៍ (24 ម៉ោង) ដោយមានសិស្ស 10 នាក់ក្នុងមួយថ្នាក់។'
+                answer: 'វគ្គសិក្សារ៉ូបូត (RB) — ជំនាញបច្ចេកទេស\n• កម្មវិធីសិក្សា៖ Microbit, Arduino និងច្រើនទៀត\n• រយៈពេល៖ 12 សប្តាហ៍ (24 ម៉ោង)\n• ចំនួនសិស្ស៖ 10 នាក់\n\nអ្នកនឹងរៀនមូលដ្ឋានអេឡិចត្រូនិក និងរ៉ូបូត កសាង និងសរសេរកូដគម្រោង Microbit និង Arduino ព្រមទាំងដោះស្រាយបញ្ហាហាដវែរពិតប្រាកដ។',
+                fee: 'តម្លៃសិក្សាវគ្គរ៉ូបូតអាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'graphic',
             kw: ['graphic design', 'graphic', 'photoshop', 'illustrator', 'indesign', 'design', 'gd', 'រចនាក្រាហ្វិក', 'រចនា'],
             en: {
-                answer: "Graphic Design (GD) — Digital Media\n• Curriculum: Photoshop & Illustrator + InDesign\n• Duration: 60 hours\n• Class size: 10 students\n• Tuition: $160.00\n\nBuild logo, branding and social media designs, edit photos, create vector illustrations and finish print-ready portfolio projects.",
-                fee: 'Graphic Design costs $160.00 for the full 60-hour program, with 10 students per class.'
+                answer: "Graphic Design (GD) — Digital Media\n• Curriculum: Photoshop & Illustrator + InDesign\n• Duration: 60 hours\n• Class size: 10 students\n\nBuild logo, branding and social media designs, edit photos, create vector illustrations and finish print-ready portfolio projects.",
+                fee: 'Tuition for Graphic Design varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'រចនាក្រាហ្វិក (GD) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ Photoshop និង Illustrator + InDesign\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 10 នាក់\n• តម្លៃ៖ $160.00\n\nអ្នកនឹងបង្កើតឡូហ្គោ អត្តសញ្ញាណម៉ាក និងការរចនាបណ្តាញសង្គម កាត់តរូបថត គូររូបវ៉ិចទ័រ និងបញ្ចប់គម្រោងផលប័ត្រដែលអាចបោះពុម្ពបាន។',
-                fee: 'រចនាក្រាហ្វិកមានតម្លៃ $160.00 សម្រាប់កម្មវិធីពេញ 60 ម៉ោង ដោយមានសិស្ស 10 នាក់ក្នុងមួយថ្នាក់។'
+                answer: 'រចនាក្រាហ្វិក (GD) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ Photoshop និង Illustrator + InDesign\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 10 នាក់\n\nអ្នកនឹងបង្កើតឡូហ្គោ អត្តសញ្ញាណម៉ាក និងការរចនាបណ្តាញសង្គម កាត់តរូបថត គូររូបវ៉ិចទ័រ និងបញ្ចប់គម្រោងផលប័ត្រដែលអាចបោះពុម្ពបាន។',
+                fee: 'តម្លៃសិក្សាវគ្គរចនាក្រាហ្វិកអាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'photopro',
             kw: ['photography for professional', 'professional photography', 'pgpro', 'studio photography', 'lightroom', 'ការថតរូបអាជីព'],
             en: {
-                answer: "Photography for Professional (PGpro) — Digital Media\n• Curriculum: Lightroom + studio & outdoor practice\n• Duration: 25 hours\n• Class size: 10 students\n• Tuition: $200.00 (or $100.00 per session)\n\nMaster manual camera control, studio and natural lighting, portraits, product photography and professional retouching in Lightroom.",
-                fee: 'Photography for Professional costs $200.00 for the full 25-hour program, or $100.00 per session. Class size is 10 students.'
+                answer: "Photography for Professional (PGpro) — Digital Media\n• Curriculum: Lightroom + studio & outdoor practice\n• Duration: 25 hours\n• Class size: 10 students\n\nMaster manual camera control, studio and natural lighting, portraits, product photography and professional retouching in Lightroom.",
+                fee: 'Tuition for Photography for Professional varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'ការថតរូបអាជីព (PGpro) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ Lightroom + ការអនុវត្តក្នុងស្ទូឌីយោ និងខាងក្រៅ\n• រយៈពេល៖ 25 ម៉ោង\n• ចំនួនសិស្ស៖ 10 នាក់\n• តម្លៃ៖ $200.00 (ឬ $100.00 ក្នុងមួយវគ្គ)\n\nអ្នកនឹងធ្វើជាម្ចាស់ការគ្រប់គ្រងកាមេរ៉ាដោយដៃ ពន្លឺស្ទូឌីយោ និងធម្មជាតិ រូបថតមុខ រូបថតផលិតផល និងការកែរូបថតវិជ្ជាជីវៈក្នុង Lightroom។',
-                fee: 'ការថតរូបអាជីពមានតម្លៃ $200.00 សម្រាប់កម្មវិធីពេញ 25 ម៉ោង ឬ $100.00 ក្នុងមួយវគ្គ។ ថ្នាក់មានសិស្ស 10 នាក់។'
+                answer: 'ការថតរូបអាជីព (PGpro) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ Lightroom + ការអនុវត្តក្នុងស្ទូឌីយោ និងខាងក្រៅ\n• រយៈពេល៖ 25 ម៉ោង\n• ចំនួនសិស្ស៖ 10 នាក់\n\nអ្នកនឹងធ្វើជាម្ចាស់ការគ្រប់គ្រងកាមេរ៉ាដោយដៃ ពន្លឺស្ទូឌីយោ និងធម្មជាតិ រូបថតមុខ រូបថតផលិតផល និងការកែរូបថតវិជ្ជាជីវៈក្នុង Lightroom។',
+                fee: 'តម្លៃសិក្សាវគ្គថតរូបអាជីពអាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'photobeg',
             kw: ['photography for beginner', 'beginner photography', 'pgbeg', 'basic photography', 'photography class', 'ការថតរូបថ្នាក់ដំបូង', 'ថតរូបថ្នាក់ដំបូង'],
             en: {
-                answer: "Photography for Beginner (PGbeg) — Digital Media\n• Curriculum: Lightroom + camera basics\n• Duration: 2 weeks (10 hours)\n• Class size: Small group\n• Tuition: $40.00\n\nLearn your camera and manual mode, composition and natural-light techniques, then finish quick photo edits in Lightroom.",
-                fee: 'Photography for Beginner costs $40.00 for the 2-week program (10 hours). Classes are kept small.'
+                answer: "Photography for Beginner (PGbeg) — Digital Media\n• Curriculum: Lightroom + camera basics\n• Duration: 2 weeks (10 hours)\n• Class size: Small group\n\nLearn your camera and manual mode, composition and natural-light techniques, then finish quick photo edits in Lightroom.",
+                fee: 'Tuition for Photography for Beginner varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'ការថតរូបថ្នាក់ដំបូង (PGbeg) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ Lightroom + មូលដ្ឋានកាមេរ៉ា\n• រយៈពេល៖ 2 សប្តាហ៍ (10 ម៉ោង)\n• ចំនួនសិស្ស៖ ក្រុមតូច\n• តម្លៃ៖ $40.00\n\nអ្នកនឹងយល់ពីកាមេរ៉ា និងរបៀបថតដោយដៃ បច្ចេកទេសរៀបចំរូប និងពន្លឺធម្មជាតិ បន្ទាប់មកកាត់តរូបថតរហ័សក្នុង Lightroom។',
-                fee: 'ការថតរូបថ្នាក់ដំបូងមានតម្លៃ $40.00 សម្រាប់កម្មវិធី 2 សប្តាហ៍ (10 ម៉ោង)។ ថ្នាក់រក្សាទំហំតូច។'
+                answer: 'ការថតរូបថ្នាក់ដំបូង (PGbeg) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ Lightroom + មូលដ្ឋានកាមេរ៉ា\n• រយៈពេល៖ 2 សប្តាហ៍ (10 ម៉ោង)\n• ចំនួនសិស្ស៖ ក្រុមតូច\n\nអ្នកនឹងយល់ពីកាមេរ៉ា និងរបៀបថតដោយដៃ បច្ចេកទេសរៀបចំរូប និងពន្លឺធម្មជាតិ បន្ទាប់មកកាត់តរូបថតរហ័សក្នុង Lightroom។',
+                fee: 'តម្លៃសិក្សាវគ្គថតរូបថ្នាក់ដំបូងអាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'cinematography',
             kw: ['cinematography', 'videography', 'film making', 'filmmaking', 'video production', 'filming', 'video editing', 'video', 'editing', 'vg', 'ការថតភាពយន្ត', 'ថតភាពយន្ត', 'ថតវីដេអូ'],
             en: {
-                answer: "Cinematography (VG) — Digital Media\n• Curriculum: Filming, storytelling and video production\n• Duration: Flexible\n• Class size: 15 students\n• Tuition: $250.00\n\nLearn camera movement, framing and cinematic lighting, plan and direct a story, then shoot and edit content for brands and social media.",
-                fee: 'Cinematography costs $250.00 with a flexible schedule. Contact us for the next start date.'
+                answer: "Cinematography (VG) — Digital Media\n• Curriculum: Filming, storytelling and video production\n• Duration: Flexible\n• Class size: 15 students\n\nLearn camera movement, framing and cinematic lighting, plan and direct a story, then shoot and edit content for brands and social media.",
+                fee: 'Tuition for Cinematography varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'ការថតភាពយន្ត (VG) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ ការថត ការនិទានរឿង និងការផលិតវីដេអូ\n• រយៈពេល៖ បត់បែនតាមកាលវិភាគ\n• ចំនួនសិស្ស៖ 15 នាក់\n• តម្លៃ៖ $250.00\n\nអ្នកនឹងរៀនចលនាកាមេរ៉ា ការរៀបចំស៊ុម ពន្លឺបែបភាពយន្ត ការរៀបចំផែនការ និងដឹកនាំរឿង បន្ទាប់មកថត និងកាត់តខ្លឹមសារសម្រាប់ម៉ាក និងបណ្តាញសង្គម។',
-                fee: 'ការថតភាពយន្តមានតម្លៃ $250.00 ជាមួយកាលវិភាគបត់បែន។ សូមទាក់ទងយើងសម្រាប់កាលបរិច្ឆេទចាប់ផ្តើមបន្ទាប់។'
+                answer: 'ការថតភាពយន្ត (VG) — មេឌៀឌីជីថល\n• កម្មវិធីសិក្សា៖ ការថត ការនិទានរឿង និងការផលិតវីដេអូ\n• រយៈពេល៖ បត់បែនតាមកាលវិភាគ\n• ចំនួនសិស្ស៖ 15 នាក់\n\nអ្នកនឹងរៀនចលនាកាមេរ៉ា ការរៀបចំស៊ុម ពន្លឺបែបភាពយន្ត ការរៀបចំផែនការ និងដឹកនាំរឿង បន្ទាប់មកថត និងកាត់តខ្លឹមសារសម្រាប់ម៉ាក និងបណ្តាញសង្គម។',
+                fee: 'តម្លៃសិក្សាវគ្គថតភាពយន្តអាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'genai',
             kw: ['generative ai', 'gen ai', 'ccs-100', 'ccs100', 'ai course', 'generative', 'បញ្ញាសិប្បនិម្មិត'],
             en: {
-                answer: "Generative AI (CCS-100) — Pearson Professional Certification\n• Curriculum: Pearson Generative AI Fundamentals (CCS-100)\n• Duration: 60 hours\n• Class size: 15 students\n• Tuition: $300.00\n\nCover generative AI concepts, prompts and use cases, responsible AI at work, and preparation for the Pearson CCS-100 certification exam.",
-                fee: 'Generative AI (CCS-100) costs $300.00 for the 60-hour Pearson certification program.'
+                answer: "Generative AI (CCS-100) — Pearson Professional Certification\n• Curriculum: Pearson Generative AI Fundamentals (CCS-100)\n• Duration: 60 hours\n• Class size: 15 students\n\nCover generative AI concepts, prompts and use cases, responsible AI at work, and preparation for the Pearson CCS-100 certification exam.",
+                fee: 'Tuition for the Generative AI (CCS-100) program varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'បញ្ញាសិប្បនិម្មិតបង្កើត (CCS-100) — វិញ្ញាបនបត្រអាជីព Pearson\n• កម្មវិធីសិក្សា៖ Pearson Generative AI Fundamentals (CCS-100)\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n• តម្លៃ៖ $300.00\n\nអ្នកនឹងរៀនគំនិត Generative AI ការសរសេរ prompt ករណីប្រើប្រាស់ ការប្រើ AI ដោយទំនួលខុសត្រូវក្នុងការងារ និងការរៀបចំសម្រាប់ការប្រឡង Pearson CCS-100។',
-                fee: 'វគ្គ Generative AI (CCS-100) មានតម្លៃ $300.00 សម្រាប់កម្មវិធីវិញ្ញាបនបត្រ Pearson 60 ម៉ោង។'
+                answer: 'បញ្ញាសិប្បនិម្មិតបង្កើត (CCS-100) — វិញ្ញាបនបត្រអាជីព Pearson\n• កម្មវិធីសិក្សា៖ Pearson Generative AI Fundamentals (CCS-100)\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n\nអ្នកនឹងរៀនគំនិត Generative AI ការសរសេរ prompt ករណីប្រើប្រាស់ ការប្រើ AI ដោយទំនួលខុសត្រូវក្នុងការងារ និងការរៀបចំសម្រាប់ការប្រឡង Pearson CCS-100។',
+                fee: 'តម្លៃសិក្សាវគ្គ Generative AI (CCS-100) អាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'cybersecurity',
             kw: ['cybersecurity', 'cyber security', 'inf-105', 'inf105', 'security course', 'សន្តិសុខសាយប័រ'],
             en: {
-                answer: "IT Specialist CyberSecurity (INF-105) — Pearson Professional Certification\n• Curriculum: Pearson IT Specialist CyberSecurity (INF-105)\n• Duration: 60 hours\n• Class size: 15 students\n• Tuition: $300.00\n\nStudy threats, attacks and security best practices; secure devices, networks and data; and prepare for the Pearson INF-105 certification exam.",
-                fee: 'IT Specialist CyberSecurity (INF-105) costs $300.00 for the 60-hour Pearson certification program.'
+                answer: "IT Specialist CyberSecurity (INF-105) — Pearson Professional Certification\n• Curriculum: Pearson IT Specialist CyberSecurity (INF-105)\n• Duration: 60 hours\n• Class size: 15 students\n\nStudy threats, attacks and security best practices; secure devices, networks and data; and prepare for the Pearson INF-105 certification exam.",
+                fee: 'Tuition for IT Specialist CyberSecurity (INF-105) varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'អ្នកជំនាញ IT សន្តិសុខសាយប័រ (INF-105) — វិញ្ញាបនបត្រអាជីព Pearson\n• កម្មវិធីសិក្សា៖ Pearson IT Specialist CyberSecurity (INF-105)\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n• តម្លៃ៖ $300.00\n\nអ្នកនឹងសិក្សាការគំរាមកំហែង ការវាយប្រហារ និងការអនុវត្តល្អបំផុតផ្នែកសុវត្ថិភាព ការពារឧបករណ៍ បណ្តាញ និងទិន្នន័យ និងការរៀបចំសម្រាប់ការប្រឡង Pearson INF-105។',
-                fee: 'អ្នកជំនាញ IT សន្តិសុខសាយប័រ (INF-105) មានតម្លៃ $300.00 សម្រាប់កម្មវិធីវិញ្ញាបនបត្រ Pearson 60 ម៉ោង។'
+                answer: 'អ្នកជំនាញ IT សន្តិសុខសាយប័រ (INF-105) — វិញ្ញាបនបត្រអាជីព Pearson\n• កម្មវិធីសិក្សា៖ Pearson IT Specialist CyberSecurity (INF-105)\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n\nអ្នកនឹងសិក្សាការគំរាមកំហែង ការវាយប្រហារ និងការអនុវត្តល្អបំផុតផ្នែកសុវត្ថិភាព ការពារឧបករណ៍ បណ្តាញ និងទិន្នន័យ និងការរៀបចំសម្រាប់ការប្រឡង Pearson INF-105។',
+                fee: 'តម្លៃសិក្សាវគ្គអ្នកជំនាញ IT សន្តិសុខសាយប័រ (INF-105) អាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         },
         {
             id: 'software',
             kw: ['software development', 'software', 'programming', 'coding', 'python', 'java', 'javascript', 'html', 'css', 'pc305', 'inf-305', 'inf305', 'ការអភិវឌ្ឍន៍កម្មវិធី', 'សរសេរកម្មវិធី', 'កូដ'],
             en: {
-                answer: "Software Development (PC305) — Pearson Professional Certification\n• Curriculum: Pearson IT Specialist Software Development (INF-305)\n• Duration: 60 hours\n• Class size: 15 students\n• Tuition: $300.00\n\nLearn programming logic, data and algorithms, build and debug real software projects, and prepare for the Pearson PC305 certification exam.",
-                fee: 'Software Development (PC305) costs $300.00 for the 60-hour Pearson certification program.'
+                answer: "Software Development (PC305) — Pearson Professional Certification\n• Curriculum: Pearson IT Specialist Software Development (INF-305)\n• Duration: 60 hours\n• Class size: 15 students\n\nLearn programming logic, data and algorithms, build and debug real software projects, and prepare for the Pearson PC305 certification exam.",
+                fee: 'Tuition for Software Development (PC305) varies by intake. Please contact our team for the current fee and payment options.'
             },
             km: {
-                answer: 'ការអភិវឌ្ឍន៍កម្មវិធី (PC305) — វិញ្ញាបនបត្រអាជីព Pearson\n• កម្មវិធីសិក្សា៖ Pearson IT Specialist Software Development (INF-305)\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n• តម្លៃ៖ $300.00\n\nអ្នកនឹងរៀនតក្កវិជ្ជាសរសេរកម្មវិធី ទិន្នន័យ និងក្បួនដោះស្រាយ កសាង និងដោះស្រាយកំហុសគម្រោងកម្មវិធីពិតប្រាកដ និងការរៀបចំសម្រាប់ការប្រឡង Pearson PC305។',
-                fee: 'ការអភិវឌ្ឍន៍កម្មវិធី (PC305) មានតម្លៃ $300.00 សម្រាប់កម្មវិធីវិញ្ញាបនបត្រ Pearson 60 ម៉ោង។'
+                answer: 'ការអភិវឌ្ឍន៍កម្មវិធី (PC305) — វិញ្ញាបនបត្រអាជីព Pearson\n• កម្មវិធីសិក្សា៖ Pearson IT Specialist Software Development (INF-305)\n• រយៈពេល៖ 60 ម៉ោង\n• ចំនួនសិស្ស៖ 15 នាក់\n\nអ្នកនឹងរៀនតក្កវិជ្ជាសរសេរកម្មវិធី ទិន្នន័យ និងក្បួនដោះស្រាយ កសាង និងដោះស្រាយកំហុសគម្រោងកម្មវិធីពិតប្រាកដ និងការរៀបចំសម្រាប់ការប្រឡង Pearson PC305។',
+                fee: 'តម្លៃសិក្សាវគ្គការអភិវឌ្ឍន៍កម្មវិធី (PC305) អាចប្រែប្រួលតាមវគ្គ។ សូមទាក់ទងក្រុមការងារយើងសម្រាប់តម្លៃបច្ចុប្បន្ន និងជម្រើសបង់ប្រាក់។'
             }
         }
     ];
