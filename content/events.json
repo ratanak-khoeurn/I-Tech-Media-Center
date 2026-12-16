@@ -78,6 +78,21 @@
       "location_km": "ភ្នំពេញ",
       "cta_en": "Holiday",
       "cta_km": "ថ្ងៃឈប់សម្រាក"
+    },
+    {
+      "title_en": "Grand Opening",
+      "title_km": "ពិធីបើកសម្ភោធ មជ្ឈមណ្ឌល អាយថេក មេឌា",
+      "description_en": "We're going to have a grand opening on 6th January 2027",
+      "description_km": "ពួកយើងនឹងមានការបើកសម្ពោធដ៏អស្ចារ្យនៅថ្ងៃទី 6 ខែមករា ឆ្នាំ 2027",
+      "day": "1",
+      "month_en": "January",
+      "month_km": "2027",
+      "time_en": "9AM-11AM",
+      "time_km": "៩ ព្រឹករហូតដល់ ១១ ថ្ងៃត្រង់",
+      "location_en": "Building #108, St. 472, Sangkat Toul Tom Poung I, Khan Chamkarmorn, Phnom Penh",
+      "location_km": "អគារលេខ ១០៨ ផ្លូវលេខ ៤៧២ សង្កាត់ទួលទំពូង ១ ខណ្ឌចំការមន រាជធានីភ្នំពេញ",
+      "cta_en": "Join Us!",
+      "cta_km": "ចូលរួម ជាមួយពួកយើង"
     }
   ]
 }
