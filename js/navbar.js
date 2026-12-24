@@ -1,7 +1,7 @@
 (function () {
     var page = (window.location.pathname.split('/').pop() || 'index').toLowerCase().replace(/\.html?$/, '') || 'index';
 
-    var pages = ['booking', 'team', 'testimonial', 'news', 'event', 'promotion', 'partner', 'gallery'];
+    var pages = ['booking', 'team', 'news', 'event', 'promotion', 'partner', 'gallery'];
     var onPages = pages.indexOf(page) !== -1;
 
     function navLink(href, label, key) {
@@ -31,7 +31,7 @@
         '                <div class="dropdown-menu m-0">',
         '                    <a href="booking" class="dropdown-item">Enroll</a>',
         '                    <a href="team" class="dropdown-item" hidden>Instructors</a>',
-        '                    <a href="testimonial" class="dropdown-item">Testimonials</a>',
+        '                    <a href="testimonial" class="dropdown-item" hidden>Testimonials</a>',
         '                    <a href="news" class="dropdown-item">News &amp; Updates</a>',
         '                    <a href="event" class="dropdown-item">Events</a>',
         '                    <a href="promotion" class="dropdown-item">Promotions</a>',

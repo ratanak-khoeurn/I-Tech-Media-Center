@@ -77,10 +77,6 @@
                 text: 'Our instructors are experienced professionals in design, photography, cinematography, computer office and IT. Contact us if you would like to learn more about our teaching team.',
                 links: [['Contact us', 'contact']]
             },
-            testimonials: {
-                text: 'Our students study graphic design, photography, cinematography, computer office and IT. Read their feedback on the Testimonials page.',
-                links: [['Student testimonials', 'testimonial']]
-            },
             news: {
                 text: 'Course announcements, campus updates and student success stories are on our News & Updates page. The latest post is about new term enrollment.',
                 links: [['News & Updates', 'news'], ['Enroll online', 'booking']]
@@ -155,10 +151,6 @@
             instructors: {
                 text: 'គ្រូបង្គោលរបស់យើងជាអ្នកជំនាញដែលមានបទពិសោធន៍ក្នុងរចនា ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ សូមទាក់ទងយើង ប្រសិនបើអ្នកចង់ស្វែងយល់បន្ថែមអំពីក្រុមគ្រូបង្គោលរបស់យើង។',
                 links: [['ទាក់ទងយើង', 'contact']]
-            },
-            testimonials: {
-                text: 'សិស្សរបស់យើងរៀនរចនាក្រាហ្វិក ការថតរូប ការថតភាពយន្ត កុំព្យូទ័រការិយាល័យ និង IT។ អានមតិរបស់ពួកគេនៅទំព័រមតិអ្នករៀន។',
-                links: [['មតិអ្នករៀន', 'testimonial']]
             },
             news: {
                 text: 'ការជូនដំណឹងអំពីវគ្គសិក្សា ព័ត៌មានថ្មីៗក្នុងសាលា និងរឿងជោគជ័យរបស់សិស្ស មាននៅទំព័រព័ត៌មាន និងបច្ចុប្បន្នភាព។ ព័ត៌មានចុងក្រោយគឺអំពីការចុះឈ្មោះឆមាសថ្មី។',
@@ -309,7 +301,6 @@
         { id: 'contact', kw: ['contact', 'phone', 'call', 'email', 'telegram', 'facebook', 'linkedin', 'youtube', 'message', 'ទំនាក់ទំនង', 'ទូរស័ព្ទ', 'អ៊ីមែល', 'ហ្វេសប៊ុក', 'តេឡេក្រាម'] },
         { id: 'human', kw: ['human', 'agent', 'real person', 'speak to someone', 'talk to someone', 'customer service', 'support', 'staff', 'មនុស្ស', 'បុគ្គលិក', 'ជួយផ្ទាល់'] },
         { id: 'instructors', kw: ['instructor', 'instructors', 'teacher', 'teachers', 'trainer', 'trainers', 'គ្រូ', 'គ្រូបង្គោល', 'បង្គោល'] },
-        { id: 'testimonials', kw: ['testimonial', 'testimonials', 'review', 'reviews', 'feedback', 'student say', 'មតិ', 'មតិអ្នករៀន', 'ការវាយតម្លៃ'] },
         { id: 'events', kw: ['event', 'events', 'workshop', 'workshops', 'open day', 'info session', 'career talk', 'កម្មវិធី', 'សិក្ខាសាលា', 'ថ្ងៃបើកទ្វារ'] },
         { id: 'news', kw: ['news', 'update', 'updates', 'announcement', 'announcements', 'blog', 'ព័ត៌មាន', 'បច្ចុប្បន្នភាព', 'ជូនដំណឹង'] },
         { id: 'gallery', kw: ['gallery', 'photos', 'pictures', 'album', 'images', 'graduation photo', 'វិចិត្រសាល', 'រូបភាព', 'រូបថត'] },
