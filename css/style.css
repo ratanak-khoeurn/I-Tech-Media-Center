@@ -66,7 +66,7 @@ html {
 }
 
 .ff-secondary {
-    font-family: 'Pacifico', cursive;
+    font-family: 'Proxima Nova', 'ProximaNova', 'Helvetica Neue', Arial, sans-serif;
 }
 
 .fw-medium {
@@ -4112,7 +4112,7 @@ html[lang="en"] .hero-title {
 }
 
 html[lang="en"] .ff-secondary {
-    font-family: 'Pacifico', cursive;
+    font-family: 'Proxima Nova', 'ProximaNova', 'Helvetica Neue', Arial, sans-serif;
 }
 
 html[lang="en"] *:not(.ff-secondary):not(.fa):not(.fab):not(.fas):not(.far):not(.fal):not(.fad):not(.bi) {
