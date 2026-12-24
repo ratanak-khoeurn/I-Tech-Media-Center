@@ -17,6 +17,22 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../fonts/ProximaNova-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../fonts/ProximaNova-Extrabold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --primary: #2189CA;
     --accent: #F9A01F;
@@ -94,7 +110,7 @@ html {
 
 /*** Button ***/
 .btn {
-    font-family: 'Nunito', sans-serif;
+    font-family: 'Proxima Nova', 'ProximaNova', 'Helvetica Neue', Arial, sans-serif;
     font-weight: 500;
     text-transform: uppercase;
     transition: .5s;
@@ -2344,7 +2360,7 @@ html[lang="km"] .section-title {
 .chatbot-input {
     flex: 1;
     min-width: 0;
-    border: 1px solid #CFE0EE;
+    border: 1px solid #CFE3F3;
     border-radius: 999px;
     padding: 9px 14px;
     font-size: 14px;
@@ -2747,14 +2763,6 @@ html[lang="km"] .promotion-eyebrow {
 
 .partner-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 16px 36px rgba(15, 23, 43, .12);
-}
-
-.partner-media {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 28px;
     background: #F4F9FD;
     border-right: 1px solid #E6EEF6;
 }
@@ -4075,4 +4083,38 @@ html[lang="km"] .about-eyebrow {
     .about-cta:focus i {
         transform: none;
     }
+}
+
+/* English typography - Proxima Nova is used when the font is licensed and installed
+   or served locally by the site. Keep readable system fallbacks for compatibility. */
+html[lang="en"] body {
+    font-weight: 500;
+}
+
+html[lang="en"] body,
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] h3,
+html[lang="en"] h4,
+html[lang="en"] h5,
+html[lang="en"] h6,
+html[lang="en"] .btn,
+html[lang="en"] .navbar-nav .nav-link,
+html[lang="en"] .dropdown-item,
+html[lang="en"] .form-control,
+html[lang="en"] .form-select,
+html[lang="en"] input,
+html[lang="en"] textarea,
+html[lang="en"] .ff-secondary,
+html[lang="en"] .section-title,
+html[lang="en"] .hero-title {
+    font-family: 'Proxima Nova', 'ProximaNova', 'Helvetica Neue', Arial, sans-serif;
+}
+
+html[lang="en"] .ff-secondary {
+    font-family: 'Pacifico', cursive;
+}
+
+html[lang="en"] *:not(.ff-secondary):not(.fa):not(.fab):not(.fas):not(.far):not(.fal):not(.fad):not(.bi) {
+    font-family: 'Proxima Nova', 'ProximaNova', 'Helvetica Neue', Arial, sans-serif !important;
 }
