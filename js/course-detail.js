@@ -86,12 +86,27 @@
             return slug(item.title_en) === requested;
         }) || courseData[0];
 
+        var isGenerativeAI = course.code === 'CCS-100';
+        var isSoftwareDevelopment = course.code === 'PC305';
+        var isPhotographyBeginner = course.code === 'PGbeg';
+        var isAdvancedPhotography = course.code === 'PHO-201';
+        var standardPage = document.querySelector('[data-standard-course-detail]');
+        var aiPage = document.querySelector('[data-ai-course-page]');
+        var softwarePage = document.querySelector('[data-software-course-page]');
+        var photographyPage = document.querySelector('[data-photography-course-page]');
+        var advancedPhotographyPage = document.querySelector('[data-advanced-photography-page]');
+        if (standardPage) standardPage.hidden = isGenerativeAI || isSoftwareDevelopment || isPhotographyBeginner || isAdvancedPhotography;
+        if (aiPage) aiPage.hidden = !isGenerativeAI;
+        if (softwarePage) softwarePage.hidden = !isSoftwareDevelopment;
+        if (photographyPage) photographyPage.hidden = !isPhotographyBeginner;
+        if (advancedPhotographyPage) advancedPhotographyPage.hidden = !isAdvancedPhotography;
+
         var title = text(course, 'title');
         var points = text(course, 'points').split(/\r?\n/).map(function (point) { return point.trim(); }).filter(Boolean);
         var duration = text(course, 'duration');
         var classSize = text(course, 'class_size');
 
-        document.title = title + ' | I-Tech Media Center';
+        document.title = (isPhotographyBeginner ? 'Photography for Beginners' : title) + ' | I-Tech Media Center';
         setText('[data-detail-code]', course.code);
         setText('[data-detail-title]', title);
         setText('[data-detail-subtitle]', text(course, 'curriculum'));

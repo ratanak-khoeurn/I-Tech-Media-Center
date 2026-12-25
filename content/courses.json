@@ -93,6 +93,23 @@
       "tuition": "$40.00"
     },
     {
+      "title_en": "Advanced Photography",
+      "title_km": "ការថតរូបកម្រិតខ្ពស់",
+      "group": "local",
+      "code": "PHO-201",
+      "icon": "fa fa-camera-retro",
+      "tag_en": "Digital Media",
+      "tag_km": "មេឌៀឌីជីថល",
+      "curriculum_en": "Creative exposure, studio lighting, visual storytelling and Lightroom editing",
+      "curriculum_km": "ការបញ្ចេញពន្លឺប្រកបដោយភាពច្នៃប្រឌិត ពន្លឺស្ទូឌីយោ ការនិទានរឿងតាមរូបភាព និងការកាត់តក្នុង Lightroom",
+      "points_en": "Take full control of exposure, focus, RAW and advanced camera techniques\nCreate portraits and product photos with studio and mixed lighting\nEdit and present a consistent 10-photo portfolio in Lightroom and Photoshop",
+      "points_km": "គ្រប់គ្រងការបញ្ចេញពន្លឺ ការផ្តោត RAW និងបច្ចេកទេសកាមេរ៉ាកម្រិតខ្ពស់\nថតរូបមនុស្ស និងផលិតផលដោយប្រើពន្លឺស្ទូឌីយោ និងពន្លឺចម្រុះ\nកាត់ត និងបង្ហាញផលប័ត្ររូបថត 10 សន្លឹកដែលមានរចនាបថស៊ីសង្វាក់គ្នា ក្នុង Lightroom និង Photoshop",
+      "duration_en": "25 Hours",
+      "duration_km": "25 ម៉ោង",
+      "class_size_en": "15",
+      "class_size_km": "15"
+    },
+    {
       "title_en": "Cinematography",
       "title_km": "ការថតភាពយន្ត",
       "group": "local",
