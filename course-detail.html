@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Course Details | I-Tech Media Center</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="I-Tech Media course details, curriculum, duration and tuition" name="description">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="lib/fontawesome/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+    <div class="container-xxl position-relative p-0">
+        <div id="site-navbar"></div>
+        <script src="js/navbar.js"></script>
+    </div>
+
+    <main>
+        <section class="course-detail-hero">
+            <div class="container">
+                <nav class="course-detail-breadcrumb" aria-label="Breadcrumb">
+                    <a href="./" data-detail-label="home">Home</a>
+                    <span>/</span>
+                    <a href="menu" data-detail-label="courses">Courses</a>
+                    <span>/</span>
+                    <span data-detail-label="certifications">Certifications</span>
+                </nav>
+
+                <div class="course-detail-hero-grid">
+                    <div class="course-detail-hero-copy">
+                        <span class="course-detail-code" data-detail-code>CCS-100</span>
+                        <h1 data-detail-title>Generative AI Fundamentals</h1>
+                        <p data-detail-subtitle>Learn practical AI skills in Khmer and English.</p>
+                        <div class="course-detail-instructor" data-detail-section="instructor">
+                            <span class="course-detail-instructor-icon"><i class="fa fa-chalkboard-teacher" aria-hidden="true"></i></span>
+                            <div>
+                                <small data-detail-label="offered">Offered by I-Tech Media</small>
+                                <strong>Pearson Silver Partner</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="course-detail-enroll-card">
+                        <div class="course-detail-price">
+                            <span data-detail-label="courseFee">Course fee</span>
+                            <strong data-detail-price>$300.00</strong>
+                        </div>
+                        <a class="btn btn-primary course-detail-enroll" href="booking" data-detail-label="enroll">Enroll now</a>
+                        <ul>
+                            <li><i class="fa fa-check-circle" aria-hidden="true"></i><span data-detail-duration>60 class hours</span></li>
+                            <li><i class="fa fa-check-circle" aria-hidden="true"></i><span data-detail-level>Beginner friendly</span></li>
+                            <li><i class="fa fa-check-circle" aria-hidden="true"></i><span data-detail-class>Up to 15 learners</span></li>
+                        </ul>
+                    </aside>
+                </div>
+
+                <div class="course-detail-overview">
+                    <div><i class="fa fa-calendar-alt" aria-hidden="true"></i><strong data-detail-weeks>8-week course</strong></div>
+                    <div><i class="fa fa-folder-open" aria-hidden="true"></i><strong data-detail-projects>8 projects for your portfolio</strong></div>
+                    <div><i class="fa fa-layer-group" aria-hidden="true"></i><strong data-detail-level-card>Beginner level</strong></div>
+                    <div><i class="fa fa-clock" aria-hidden="true"></i><strong data-detail-homework>60 class hours</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="course-detail-summary">
+            <div class="container">
+                <div class="course-detail-facts">
+                    <div><i class="fa fa-clock" aria-hidden="true"></i><div><small data-detail-label="duration">Duration</small><strong data-detail-duration-fact>60 Hours</strong></div></div>
+                    <div><i class="fa fa-users" aria-hidden="true"></i><div><small data-detail-label="classSize">Class size</small><strong data-detail-class-fact>15 learners</strong></div></div>
+                    <div><i class="fa fa-book-open" aria-hidden="true"></i><div><small data-detail-label="format">Learning format</small><strong data-detail-label="inPerson">In person</strong></div></div>
+                    <div><i class="fa fa-certificate" aria-hidden="true"></i><div><small data-detail-label="provider">Provider</small><strong>Pearson</strong></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="course-detail-content">
+            <div class="container">
+                <div class="course-detail-navigation">
+                    <div class="course-detail-tabs" role="tablist" aria-label="Course sections">
+                        <button type="button" class="active" data-course-tab="learn" role="tab">What you'll learn</button>
+                        <button type="button" data-course-tab="content" role="tab">Course content</button>
+                        <button type="button" data-course-tab="certificate" role="tab">Certificate</button>
+                        <button type="button" data-course-tab="instructor" role="tab">Instructor</button>
+                        <button type="button" data-course-tab="questions" role="tab">Questions</button>
+                    </div>
+                    <label class="course-detail-mobile-select">
+                        <span class="visually-hidden">Choose course section</span>
+                        <select data-course-section-select>
+                            <option value="learn">What you'll learn</option>
+                            <option value="content">Course content</option>
+                            <option value="certificate">Certificate</option>
+                            <option value="instructor">Instructor</option>
+                            <option value="questions">Questions</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="course-detail-layout">
+                    <article class="course-detail-main">
+                        <div class="course-detail-section" data-detail-section="learn">
+                            <span class="course-detail-eyebrow" data-detail-label="about">About this course</span>
+                            <h2 data-detail-label="whatLearn">What you'll learn</h2>
+                            <ul class="course-detail-learn-list" data-detail-points></ul>
+                        </div>
+
+                        <div class="course-detail-section" data-detail-section="content">
+                            <span class="course-detail-eyebrow" data-detail-label="details">Course details</span>
+                            <h2 data-detail-label="curriculum">Curriculum</h2>
+                            <p class="course-detail-curriculum" data-detail-curriculum></p>
+                        </div>
+
+                        <div class="course-detail-section" data-detail-section="skills">
+                            <span class="course-detail-eyebrow" data-detail-label="skills">Skills you'll gain</span>
+                            <h2 data-detail-label="keySkills">Key skills</h2>
+                            <div class="course-detail-skills" data-detail-skills></div>
+                        </div>
+                    </article>
+
+                    <aside class="course-detail-aside" data-detail-section="certificate">
+                        <h3 data-detail-label="detailsToKnow">Details to know</h3>
+                        <div class="course-detail-aside-item">
+                            <i class="fa fa-certificate" aria-hidden="true"></i>
+                            <div><strong data-detail-label="certificate">Certificate</strong><p data-detail-label="certificateText">Add it to your CV and LinkedIn profile</p></div>
+                        </div>
+                        <div class="course-detail-aside-item">
+                            <i class="fa fa-language" aria-hidden="true"></i>
+                            <div><strong data-detail-label="language">Language</strong><p data-detail-label="languageText">Taught in Khmer and English</p></div>
+                        </div>
+                        <div class="course-detail-aside-item">
+                            <i class="fa fa-map-marker-alt" aria-hidden="true"></i>
+                            <div><strong data-detail-label="location">Location</strong><p data-detail-label="locationText">I-Tech Media, Phnom Penh</p></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="course-detail-cta" data-detail-section="questions">
+            <div class="container">
+                <div>
+                    <span data-detail-label="ready">Ready to start?</span>
+                    <h2 data-detail-label="ctaTitle">Enroll in this course today</h2>
+                </div>
+                <a class="btn btn-primary" href="booking" data-detail-label="enroll">Enroll now</a>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="lib/jquery/jquery-3.4.1.min.js"></script>
+    <script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/course-detail.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

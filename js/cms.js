@@ -10,7 +10,8 @@
         en: {
             duration: 'Duration',
             classSize: 'Class Size',
-            enroll: 'Enroll Now',
+            contactUs: 'Contact Us',
+            viewDetails: 'View Details',
             programs: 'Programs',
             certifications: 'Certifications',
             selectCourse: 'Select a course',
@@ -27,7 +28,8 @@
         km: {
             duration: 'រយៈពេល',
             classSize: 'ចំនួនសិស្សក្នុងថ្នាក់',
-            enroll: 'ចុះឈ្មោះឥឡូវ',
+            contactUs: 'ទំនាក់ទំនងមកកាន់ពួកយើង',
+            viewDetails: 'មើលព័ត៌មានលម្អិត',
             programs: 'កម្មវិធី',
             certifications: 'វិញ្ញាបនបត្រ',
             selectCourse: 'ជ្រើសរើសវគ្គសិក្សា',
@@ -133,7 +135,10 @@
             '        <span><i class="fa fa-users" aria-hidden="true"></i><strong>' + esc(text(course, 'class_size')) + '</strong><small>' + esc(LABELS[lang].classSize) + '</small></span>',
             '      </div>',
             '    </div>',
-            '    <a class="course-cta" href="booking">' + esc(LABELS[lang].enroll) + ' <i class="fa fa-arrow-right" aria-hidden="true"></i></a>',
+            '    <div class="course-actions">',
+            '      <button type="button" class="course-detail-btn" data-course-detail data-course-code="' + esc(course.code) + '">' + esc(LABELS[lang].viewDetails) + '</button>',
+            '      <a class="course-cta" href="contact">' + esc(LABELS[lang].contactUs) + ' <i class="fa fa-arrow-right" aria-hidden="true"></i></a>',
+            '    </div>',
             '  </article>',
             '</div>'
         ].join('\n');
@@ -172,11 +177,12 @@
             ['intl', groups.international.length, 'certifications']
         ];
         counts.forEach(function (entry) {
-            var el = document.querySelector('[data-cms-count="' + entry[0] + '"]');
+            var el = document.querySelector('[data-cms_count="' + entry[0] + '"]');
             if (el) el.textContent = entry[1] + ' ' + LABELS[lang][entry[2]];
         });
 
         fillCourseOptions(list);
+        enhanceCourseCards();
     }
 
     /* ---------------------------------------------------------------- news */
@@ -662,6 +668,7 @@
         if (cache.partners) renderPartners(cache.partners.partners || []);
         if (cache.gallery) renderGallery(cache.gallery.photos || []);
         if (cache.instructors) renderInstructors(cache.instructors.instructors || []);
+        enhanceCourseCards();
         document.dispatchEvent(new CustomEvent('cms:rendered'));
     }
 
@@ -693,4 +700,116 @@
         lang = (e.detail && e.detail.lang) || (document.documentElement.lang === 'km' ? 'km' : 'en');
         renderAll();
     });
+
+    function ensureCourseDetailModal() {
+        var modal = document.getElementById('courseDetailModal');
+        if (modal) return modal;
+
+        modal = document.createElement('div');
+        modal.id = 'courseDetailModal';
+        modal.className = 'modal fade course-detail-modal';
+        modal.tabIndex = -1;
+        modal.setAttribute('aria-hidden', 'true');
+        modal.setAttribute('aria-labelledby', 'courseDetailModalTitle');
+        modal.innerHTML = [
+            '<div class="modal-dialog modal-dialog-centered modal-lg">',
+            '  <div class="modal-content">',
+            '    <div class="modal-header">',
+            '      <div>',
+            '        <span class="course-detail-tag"></span>',
+            '        <h3 class="modal-title mb-0" id="courseDetailModalTitle"></h3>',
+            '      </div>',
+            '      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>',
+            '    </div>',
+            '    <div class="modal-body">',
+            '      <p class="course-detail-curriculum"></p>',
+            '      <ul class="course-detail-points"></ul>',
+            '      <div class="course-detail-meta"></div>',
+            '    </div>',
+            '    <div class="modal-footer">',
+            '      <a class="btn btn-primary course-detail-enroll" href="booking"></a>',
+            '    </div>',
+            '  </div>',
+            '</div>'
+        ].join('');
+        document.body.appendChild(modal);
+        return modal;
+    }
+
+    function enhanceCourseCards() {
+        document.querySelectorAll('.course-card').forEach(function (card) {
+            var existingActions = card.querySelector(':scope > .course-actions');
+            if (!existingActions) {
+                var cta = card.querySelector(':scope > .course-cta');
+                if (cta) {
+                    var actions = document.createElement('div');
+                    actions.className = 'course-actions';
+                    var detail = document.createElement('button');
+                    detail.type = 'button';
+                    detail.className = 'course-detail-btn';
+                    detail.setAttribute('data-course-detail', '');
+                    var code = card.querySelector('.course-code');
+                    if (code) detail.setAttribute('data-course-code', code.textContent.trim());
+                    detail.textContent = LABELS[lang].viewDetails;
+                    cta.parentNode.insertBefore(actions, cta);
+                    actions.appendChild(detail);
+                    actions.appendChild(cta);
+                }
+            }
+
+            var detailButton = card.querySelector('[data-course-detail]');
+            if (detailButton && detailButton.dataset.enhanced) return;
+            if (detailButton) detailButton.dataset.enhanced = 'true';
+        });
+
+        var modal = ensureCourseDetailModal();
+        var modalTitle = modal.querySelector('.modal-title');
+        var modalTag = modal.querySelector('.course-detail-tag');
+        var modalCurriculum = modal.querySelector('.course-detail-curriculum');
+        var modalPoints = modal.querySelector('.course-detail-points');
+        var modalMeta = modal.querySelector('.course-detail-meta');
+        var modalEnroll = modal.querySelector('.course-detail-enroll');
+
+        document.querySelectorAll('[data-course-detail]').forEach(function (button) {
+            if (button.dataset.modalBound) return;
+            button.dataset.modalBound = 'true';
+            button.addEventListener('click', function () {
+                var card = button.closest('.course-card');
+                if (!card) return;
+
+                var title = card.querySelector('.course-title');
+                var tag = card.querySelector('.course-tag');
+                var curriculum = card.querySelector('.course-curriculum');
+                var points = card.querySelectorAll('.course-points li');
+                var meta = card.querySelectorAll('.course-meta strong');
+
+                modalTitle.textContent = title ? title.textContent : '';
+                modalTag.textContent = tag ? tag.textContent : '';
+                modalCurriculum.textContent = curriculum ? curriculum.textContent : '';
+                modalPoints.innerHTML = '';
+                points.forEach(function (point) {
+                    var item = document.createElement('li');
+                    item.textContent = point.textContent;
+                    modalPoints.appendChild(item);
+                });
+                modalMeta.innerHTML = '';
+                meta.forEach(function (value) {
+                    var item = document.createElement('span');
+                    item.textContent = value.textContent;
+                    modalMeta.appendChild(item);
+                });
+                modalEnroll.textContent = LABELS[lang].enroll;
+
+                var courseCode = button.getAttribute('data-course-code') || '';
+                var courseTitle = title ? title.textContent : '';
+                var courseSlug = courseTitle.toLowerCase()
+                    .replace(/[^a-z0-9]+/g, '-')
+                    .replace(/^-+|-+$/g, '');
+                var query = courseCode
+                    ? 'code=' + encodeURIComponent(courseCode)
+                    : 'course=' + encodeURIComponent(courseSlug);
+                window.location.href = 'course-detail.html?' + query;
+            });
+        });
+    }
 })();
