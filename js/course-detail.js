@@ -3,7 +3,7 @@
 
     var LABELS = {
         en: {
-            home: 'Home', courses: 'Courses', certifications: 'Certifications', offered: 'Offered by I-Tech Media',
+            home: 'Home', courses: 'Courses', backToCourses: 'Back to Courses', certifications: 'Certifications', offered: 'Offered by I-Tech Media',
             courseFee: 'Course fee', enroll: 'Enroll now', duration: 'Duration', classSize: 'Class size',
             format: 'Learning format', inPerson: 'In person', provider: 'Provider', about: 'About this course',
             whatLearn: "What you'll learn", details: 'Course details', curriculum: 'Curriculum',
@@ -14,10 +14,12 @@
             beginner: 'Beginner friendly', flexible: 'Flexible schedule', learners: 'learners', course: 'Course',
             weeks: 'Course duration', projects: 'Portfolio projects', homework: 'Study time',
             tabLearn: "What you'll learn", tabContent: 'Course content', tabCertificate: 'Certificate',
-            tabInstructor: 'Instructor', tabQuestions: 'Questions'
+            tabInstructor: 'Instructor', tabQuestions: 'Questions', comingSoon: 'Coming Soon',
+            comingDescription: 'We are preparing the full course details. Please check back soon.',
+            instructorLabel: 'Instructor:', instructorPending: 'Pending'
         },
         km: {
-            home: 'ទំព័រដើម', courses: 'វគ្គសិក្សា', certifications: 'វិញ្ញាបនបត្រ', offered: 'ផ្តល់ដោយ I-Tech Media',
+            home: 'ទំព័រដើម', courses: 'វគ្គសិក្សា', backToCourses: 'ត្រឡប់ទៅវគ្គសិក្សា', certifications: 'វិញ្ញាបនបត្រ', offered: 'ផ្តល់ដោយ I-Tech Media',
             courseFee: 'ថ្លៃវគ្គសិក្សា', enroll: 'ចុះឈ្មោះឥឡូវ', duration: 'រយៈពេល', classSize: 'ចំនួនសិស្ស',
             format: 'របៀបសិក្សា', inPerson: 'រៀនផ្ទាល់', provider: 'អ្នកផ្តល់', about: 'អំពីវគ្គនេះ',
             whatLearn: 'អ្វីដែលអ្នកនឹងរៀន', details: 'ព័ត៌មានវគ្គសិក្សា', curriculum: 'កម្មវិធីសិក្សា',
@@ -28,7 +30,9 @@
             beginner: 'សមរម្យសម្រាប់អ្នកចាប់ផ្តើម', flexible: 'កាលវិភាគបត់បែន', learners: 'សិស្ស', course: 'វគ្គសិក្សា',
             weeks: 'រយៈពេលវគ្គ', projects: 'គម្រោងផលប័ត្រ', homework: 'ម៉ោងសិក្សា',
             tabLearn: 'អ្វីដែលអ្នកនឹងរៀន', tabContent: 'កម្មវិធីសិក្សា', tabCertificate: 'វិញ្ញាបនបត្រ',
-            tabInstructor: 'គ្រូបង្គោល', tabQuestions: 'សំណួរ'
+            tabInstructor: 'គ្រូបង្គោល', tabQuestions: 'សំណួរ', comingSoon: 'នឹងមកដល់ឆាប់ៗនេះ',
+            comingDescription: 'យើងកំពុងរៀបចំព័ត៌មានលម្អិតអំពីវគ្គសិក្សានេះ។ សូមពិនិត្យមើលម្តងទៀតនៅពេលក្រោយ។',
+            instructorLabel: 'គ្រូបង្គោល៖', instructorPending: 'កំពុងរៀបចំ'
         }
     };
 
@@ -90,18 +94,63 @@
         var isSoftwareDevelopment = course.code === 'PC305';
         var isPhotographyBeginner = course.code === 'PGbeg';
         var isAdvancedPhotography = course.code === 'PHO-201';
+        var isGraphicDesign = course.code === 'GD';
+        var hasDedicatedPage = isGenerativeAI || isSoftwareDevelopment || isPhotographyBeginner || isAdvancedPhotography || isGraphicDesign;
         var standardPage = document.querySelector('[data-standard-course-detail]');
         var aiPage = document.querySelector('[data-ai-course-page]');
         var softwarePage = document.querySelector('[data-software-course-page]');
         var photographyPage = document.querySelector('[data-photography-course-page]');
         var advancedPhotographyPage = document.querySelector('[data-advanced-photography-page]');
-        if (standardPage) standardPage.hidden = isGenerativeAI || isSoftwareDevelopment || isPhotographyBeginner || isAdvancedPhotography;
+        var graphicDesignPage = document.querySelector('[data-graphic-design-page]');
+        var comingSoonPage = document.querySelector('[data-course-coming-soon]');
+        if (standardPage) standardPage.hidden = true;
         if (aiPage) aiPage.hidden = !isGenerativeAI;
         if (softwarePage) softwarePage.hidden = !isSoftwareDevelopment;
         if (photographyPage) photographyPage.hidden = !isPhotographyBeginner;
         if (advancedPhotographyPage) advancedPhotographyPage.hidden = !isAdvancedPhotography;
+        if (graphicDesignPage) graphicDesignPage.hidden = !isGraphicDesign;
+        if (comingSoonPage) comingSoonPage.hidden = hasDedicatedPage;
+
+        var activePage = isGenerativeAI ? aiPage : isSoftwareDevelopment ? softwarePage : isPhotographyBeginner ? photographyPage : isAdvancedPhotography ? advancedPhotographyPage : isGraphicDesign ? graphicDesignPage : comingSoonPage;
+        var backButton = document.querySelector('.course-detail-back-btn');
+        var bannerContainer = activePage && activePage.querySelector('.course-detail-hero .container, .ai-course-hero > .container, .sd-course-hero > .container, .photo-course-hero > .container, .graphic-design-hero > .container, .course-coming-banner > .container');
+        if (backButton && bannerContainer) {
+            bannerContainer.appendChild(backButton);
+            backButton.hidden = false;
+        }
 
         var title = text(course, 'title');
+        if (!hasDedicatedPage) {
+            var comingTitle = document.querySelector('[data-coming-title]');
+            var comingDescription = document.querySelector('[data-coming-description]');
+            var comingStatus = document.querySelector('[data-coming-status]');
+            var comingCode = document.querySelector('[data-coming-code]');
+            var comingCategory = document.querySelector('[data-coming-category]');
+            var comingInstructorLabel = document.querySelector('[data-coming-instructor-label]');
+            var comingInstructor = document.querySelector('[data-coming-instructor]');
+            var comingImage = document.querySelector('[data-coming-image]');
+            var comingImages = {
+                CO: 'img/training-1.jpg',
+                RB: 'img/promo-robotics.jpg',
+                GD: 'img/training-2.jpg',
+                PGpro: 'img/promo-photography.jpg',
+                VG: 'img/training-3.jpg',
+                'INF-105': 'img/training-1.jpg'
+            };
+            if (comingTitle) comingTitle.textContent = title;
+            if (comingDescription) {
+                comingDescription.textContent = text(course, 'about') || text(course, 'curriculum') || labels.comingDescription;
+            }
+            if (comingStatus) comingStatus.textContent = labels.comingSoon;
+            if (comingCode) comingCode.textContent = course.code + ' · ' + text(course, 'tag');
+            if (comingCategory) comingCategory.textContent = course.group === 'international' ? labels.certifications : text(course, 'tag');
+            if (comingInstructorLabel) comingInstructorLabel.textContent = labels.instructorLabel;
+            if (comingInstructor) comingInstructor.textContent = labels.instructorPending;
+            if (comingImage) {
+                comingImage.src = comingImages[course.code] || 'img/training-1.jpg';
+                comingImage.alt = title;
+            }
+        }
         var points = text(course, 'points').split(/\r?\n/).map(function (point) { return point.trim(); }).filter(Boolean);
         var duration = text(course, 'duration');
         var classSize = text(course, 'class_size');
