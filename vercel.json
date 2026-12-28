@@ -1,5 +1,19 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node scripts/gallery.js",
   "outputDirectory": ".",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "i-tech-media-center\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.itechmediakh.com/:path*",
+      "permanent": true
+    }
+  ]
 }
