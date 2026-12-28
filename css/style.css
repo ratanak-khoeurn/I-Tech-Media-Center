@@ -4745,7 +4745,7 @@ html[lang="en"] .course-detail-cta * {
 .ai-course-spark-two { right: 5%; bottom: 28px; font-size: 1.45rem; }
 .ai-course-art-caption { position: absolute; bottom: 0; color: rgba(255,255,255,.78); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 .ai-course-highlights { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); margin-bottom: -32px; border: 1px solid #e8eef3; border-radius: 13px; background: #fff; color: #243746; box-shadow: 0 12px 28px rgba(6,45,75,.16); }
-.ai-course-highlights > div { display: grid; align-content: center; gap: 4px; min-height: 84px; padding: 14px 17px; border-right: 1px solid #e7edf2; }
+.ai-course-highlights > div { display: grid; align-content: center; gap: 4px; min-height: 84px; padding: 14px 17px; border-right: 1px solid #e7edf2; border-radius: 20px;}
 .ai-course-highlights > div:last-child { border-right: 0; }
 .ai-course-highlights strong { font-size: .83rem; line-height: 1.35; }
 .ai-course-highlights span { color: #758391; font-size: .72rem; line-height: 1.4; }
