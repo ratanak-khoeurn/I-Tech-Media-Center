@@ -1,5 +1,12 @@
 (function () {
     var page = (window.location.pathname.split('/').pop() || 'index').toLowerCase().replace(/\.html?$/, '') || 'index';
+    // Set to true to restore enrollment sections, links, and the booking page.
+    var ENROLLMENT_ENABLED = false;
+
+    if (!ENROLLMENT_ENABLED && page === 'booking') {
+        window.location.replace('./');
+        return;
+    }
 
     var pages = ['booking', 'team', 'news', 'event', 'promotion', 'partner', 'gallery'];
     var onPages = pages.indexOf(page) !== -1;
@@ -57,6 +64,45 @@
     if (!mount) return;
 
     mount.outerHTML = html;
+
+    var enrollmentSections = document.querySelectorAll('[data-enrollment-section]');
+    Array.prototype.forEach.call(enrollmentSections, function (section) {
+        section.hidden = !ENROLLMENT_ENABLED;
+    });
+
+    var robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta) {
+        robotsMeta.setAttribute('content', ENROLLMENT_ENABLED ? 'index, follow' : 'noindex, follow');
+    }
+
+    if (!ENROLLMENT_ENABLED) {
+        function hideEnrollmentLinks(root) {
+            var links = [];
+            if (root.nodeType === 1 && root.matches('a[href]')) links.push(root);
+            if (root.querySelectorAll) {
+                links = links.concat(Array.prototype.slice.call(root.querySelectorAll('a[href]')));
+            }
+            links.forEach(function (link) {
+                try {
+                    var target = new URL(link.getAttribute('href'), window.location.href).pathname
+                        .toLowerCase().replace(/\/+$/, '').replace(/\.html?$/, '');
+                    if (target === '/booking') link.hidden = true;
+                } catch (error) {
+                    // Ignore non-URL href values such as malformed links.
+                }
+            });
+        }
+
+        hideEnrollmentLinks(document.body);
+        if (window.MutationObserver) {
+            var enrollmentLinkObserver = new MutationObserver(function (mutations) {
+                mutations.forEach(function (mutation) {
+                    Array.prototype.forEach.call(mutation.addedNodes, hideEnrollmentLinks);
+                });
+            });
+            enrollmentLinkObserver.observe(document.body, { childList: true, subtree: true });
+        }
+    }
 
     // A sticky element only sticks while its parent is in view. The placeholder
     // sits in a wrapper that ends after the hero, so promote the navbar to the
